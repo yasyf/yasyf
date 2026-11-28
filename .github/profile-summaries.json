@@ -9,7 +9,7 @@
       "summary": "the cc-skills formula moves to v1.16.11"
     }
   },
-  "generated_at": "2026-11-27T19:09:17Z",
+  "generated_at": "2026-11-28T17:45:40Z",
   "shipped": {
     "captain-hook@v12.121.92": {
       "summary": "blocks a teammate's waiting Agent spawn whatever its flags"
