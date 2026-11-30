@@ -9,7 +9,7 @@
       "summary": "the cc-skills formula moves to v1.16.11"
     }
   },
-  "generated_at": "2026-11-28T17:45:40Z",
+  "generated_at": "2026-11-30T22:54:11Z",
   "shipped": {
     "captain-hook@v12.121.92": {
       "summary": "blocks a teammate's waiting Agent spawn whatever its flags"
@@ -22,6 +22,9 @@
     },
     "cc-remote@v0.27.69": {
       "summary": "an inventory tool can wrap a bin, linking the real binary beside it"
+    },
+    "cc-review@v0.47.1": {
+      "summary": "the channel server runs the plugin's own cc-review, never the PATH copy"
     },
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"
