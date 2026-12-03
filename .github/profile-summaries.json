@@ -1,27 +1,59 @@
 {
   "activity": {
-    "PushEvent:Forge-AI/litestream": {
-      "as_of": "34667cb6b0e5",
-      "summary": "the VFS sync tests wait for the new LTX file instead of a fixed sleep"
+    "PullRequestEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-03",
+      "summary": "tightens Cursor auto-detection and registers beforeShell/MCP hooks"
+    },
+    "PullRequestEvent:yasyf/cc-context": {
+      "as_of": "2026-12-03",
+      "summary": "degrades gracefully when the GitHub identity lookup returns HTTP 403"
+    },
+    "PullRequestEvent:yasyf/cc-inbox": {
+      "as_of": "2026-12-03",
+      "summary": "answers a peer ask as root to its asker with no --lane"
+    },
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-03",
+      "summary": "uses native camelCase hook events and a /run/cursor/api.sock fallback"
+    },
+    "PullRequestEvent:yasyf/cc-remote": {
+      "as_of": "2026-12-03",
+      "summary": "returns boat creates at ready and keeps the pinned claude in ~/.local/bin"
+    },
+    "PullRequestEvent:yasyf/cc-skills": {
+      "as_of": "2026-12-03",
+      "summary": "bumps each plugin's Cursor manifest with its Claude manifest"
+    },
+    "PullRequestEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-03",
+      "summary": "one local subscriber gets messages, edits, deletes, reactions and every tap"
+    },
+    "PullRequestEvent:yasyf/synckit": {
+      "as_of": "2026-12-03",
+      "summary": "says why a routed consent found no approver"
+    },
+    "PushEvent:yasyf/cc-present": {
+      "as_of": "f2231655da07",
+      "summary": "adds a native Cursor MCP App, Canvas routing, and a Cloud steer sink"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "a8e7f5f3a04b",
-      "summary": "the cc-skills formula moves to v1.16.11"
+      "as_of": "c7b90314dfa5",
+      "summary": "the cc-orchestrate formula moves to v0.20.3"
     }
   },
-  "generated_at": "2026-12-02T07:12:13Z",
+  "generated_at": "2026-12-03T12:00:17Z",
   "shipped": {
-    "captain-hook@v12.121.92": {
-      "summary": "blocks a teammate's waiting Agent spawn whatever its flags"
-    },
-    "cc-notes@v0.76.30": {
-      "summary": "removes the send gate on durable answers"
+    "cc-notes@v0.77.1": {
+      "summary": "uses native camelCase Cursor hook events and an api.sock fallback"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.27.69": {
-      "summary": "an inventory tool can wrap a bin, linking the real binary beside it"
+    "cc-remote@v0.28.1": {
+      "summary": "returns boat creates at ready and keeps the pinned claude in ~/.local/bin"
+    },
+    "cc-review@v0.47.1": {
+      "summary": "the channel server runs the plugin's own cc-review, never the PATH copy"
     },
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"
