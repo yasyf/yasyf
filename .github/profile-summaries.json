@@ -1,47 +1,39 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-03",
-      "summary": "tightens Cursor auto-detection and registers beforeShell/MCP hooks"
+    "CreateEvent:Forge-AI/litestream": {
+      "as_of": "2026-12-04",
+      "summary": "branches to cut a lane's WAL back to journal-size-limit after each restart"
     },
-    "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-03",
-      "summary": "degrades gracefully when the GitHub identity lookup returns HTTP 403"
+    "PullRequestEvent:Forge-AI/litestream": {
+      "as_of": "2026-12-04",
+      "summary": "a finished sandsql L0 file leaves local disk once a higher level covers it"
     },
     "PullRequestEvent:yasyf/cc-inbox": {
       "as_of": "2026-12-03",
       "summary": "answers a peer ask as root to its asker with no --lane"
     },
-    "PullRequestEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-03",
-      "summary": "uses native camelCase hook events and a /run/cursor/api.sock fallback"
-    },
     "PullRequestEvent:yasyf/cc-remote": {
       "as_of": "2026-12-03",
-      "summary": "returns boat creates at ready and keeps the pinned claude in ~/.local/bin"
+      "summary": "attach finds a host Rex already lists by its nested host label"
     },
     "PullRequestEvent:yasyf/cc-skills": {
       "as_of": "2026-12-03",
       "summary": "bumps each plugin's Cursor manifest with its Claude manifest"
     },
     "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-03",
-      "summary": "one local subscriber gets messages, edits, deletes, reactions and every tap"
+      "as_of": "2026-12-04",
+      "summary": "unmarshals a plain transport reply into a fresh struct in tests"
     },
-    "PullRequestEvent:yasyf/synckit": {
-      "as_of": "2026-12-03",
-      "summary": "says why a routed consent found no approver"
-    },
-    "PushEvent:yasyf/cc-present": {
-      "as_of": "f2231655da07",
-      "summary": "adds a native Cursor MCP App, Canvas routing, and a Cloud steer sink"
+    "PushEvent:yasyf/cc-inbox": {
+      "as_of": "55308ca548dc",
+      "summary": "answers a peer ask as root to its asker with no --lane"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "c7b90314dfa5",
-      "summary": "the cc-orchestrate formula moves to v0.20.3"
+      "as_of": "caa22a6facab",
+      "summary": "the cc-remote formula moves to v0.28.1"
     }
   },
-  "generated_at": "2026-12-03T12:00:17Z",
+  "generated_at": "2026-12-04T18:18:57Z",
   "shipped": {
     "cc-notes@v0.77.1": {
       "summary": "uses native camelCase Cursor hook events and an api.sock fallback"
@@ -49,8 +41,8 @@
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.1": {
-      "summary": "returns boat creates at ready and keeps the pinned claude in ~/.local/bin"
+    "cc-remote@v0.28.6": {
+      "summary": "attach finds a host Rex already lists by its nested host label"
     },
     "cc-review@v0.47.1": {
       "summary": "the channel server runs the plugin's own cc-review, never the PATH copy"

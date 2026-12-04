@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-04T08:05:39Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-04T18:18:57Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-04` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — one local subscriber gets messages, edits, deletes, reactions and every tap
-- `2026-12-03` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — returns boat creates at ready and keeps the pinned claude in ~/.local/bin
+- `2026-12-04` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a finished sandsql L0 file leaves local disk once a higher level covers it
+- `2026-12-04` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches to cut a lane's WAL back to journal-size-limit after each restart
+- `2026-12-04` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — unmarshals a plain transport reply into a fresh struct in tests
+- `2026-12-03` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — attach finds a host Rex already lists by its nested host label
 - `2026-12-03` Pushed to [yasyf/cc-squash](https://github.com/yasyf/cc-squash)
 - `2026-12-03` Pushed to [yasyf/spawnllm](https://github.com/yasyf/spawnllm)
-- `2026-12-03` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-orchestrate formula moves to v0.20.3
-- `2026-12-03` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
+- `2026-12-03` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-remote formula moves to v0.28.1
+- `2026-12-03` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — answers a peer ask as root to its asker with no --lane
 - `2026-12-03` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — answers a peer ask as root to its asker with no --lane
 - `2026-12-03` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — bumps each plugin's Cursor manifest with its Claude manifest
 - `2026-12-03` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
-- `2026-12-03` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — uses native camelCase hook events and a /run/cursor/api.sock fallback
-- `2026-12-03` Was active in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
 - `2026-12-03` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
 
-**58,304 contributions in the last year**
+**58,344 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -123,7 +123,7 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6)
+- `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6) — attach finds a host Rex already lists by its nested host label
 - `2026-12-03` [captain-hook v12.121.99](https://github.com/yasyf/captain-hook/releases/tag/v12.121.99)
 - `2026-12-03` [cc-notes v0.77.1](https://github.com/yasyf/cc-notes/releases/tag/v0.77.1) — uses native camelCase Cursor hook events and an api.sock fallback
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
