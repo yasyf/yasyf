@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-04T18:18:57Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-05T08:14:56Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,19 +29,19 @@
 
 <!-- gh-profile:start:activity -->
 - `2026-12-04` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a finished sandsql L0 file leaves local disk once a higher level covers it
+- `2026-12-04` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
 - `2026-12-04` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches to cut a lane's WAL back to journal-size-limit after each restart
+- `2026-12-04` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-remote formula moves to v0.28.1
 - `2026-12-04` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — unmarshals a plain transport reply into a fresh struct in tests
-- `2026-12-03` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — attach finds a host Rex already lists by its nested host label
-- `2026-12-03` Pushed to [yasyf/cc-squash](https://github.com/yasyf/cc-squash)
-- `2026-12-03` Pushed to [yasyf/spawnllm](https://github.com/yasyf/spawnllm)
-- `2026-12-03` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-remote formula moves to v0.28.1
-- `2026-12-03` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — answers a peer ask as root to its asker with no --lane
-- `2026-12-03` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — answers a peer ask as root to its asker with no --lane
-- `2026-12-03` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — bumps each plugin's Cursor manifest with its Claude manifest
-- `2026-12-03` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-03` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-03` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-03` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote)
+- `2026-12-03` Pushed to [yasyf/cc-steer](https://github.com/yasyf/cc-steer)
+- `2026-12-03` Pushed to [yasyf/cc-transcript](https://github.com/yasyf/cc-transcript)
 - `2026-12-03` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-03` Pushed to [yasyf/cc-review](https://github.com/yasyf/cc-review)
 
-**58,344 contributions in the last year**
+**58,361 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
