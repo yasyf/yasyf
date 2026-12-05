@@ -4,36 +4,44 @@
       "as_of": "2026-12-04",
       "summary": "branches to cut a lane's WAL back to journal-size-limit after each restart"
     },
+    "CreateEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-03",
+      "summary": "branches a fix for a channel thread's working status reaching Slack"
+    },
     "PullRequestEvent:Forge-AI/litestream": {
       "as_of": "2026-12-04",
       "summary": "a finished sandsql L0 file leaves local disk once a higher level covers it"
     },
-    "PullRequestEvent:yasyf/cc-inbox": {
-      "as_of": "2026-12-03",
-      "summary": "answers a peer ask as root to its asker with no --lane"
+    "PushEvent:Forge-AI/litestream": {
+      "as_of": "92334530448e",
+      "summary": "a forked sandsql database never snapshots and compacts from its base"
     },
-    "PullRequestEvent:yasyf/cc-remote": {
-      "as_of": "2026-12-03",
-      "summary": "attach finds a host Rex already lists by its nested host label"
+    "PushEvent:yasyf/captain-hook": {
+      "as_of": "9ddd1bd07085",
+      "summary": "tightens Cursor auto-detection and registers beforeShell and MCP hooks"
     },
-    "PullRequestEvent:yasyf/cc-skills": {
-      "as_of": "2026-12-03",
-      "summary": "bumps each plugin's Cursor manifest with its Claude manifest"
+    "PushEvent:yasyf/cc-remote": {
+      "as_of": "90d5783e6ec9",
+      "summary": "attach opens a recorded workspace in Rex or Orca, picked from the calling terminal"
     },
-    "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-04",
-      "summary": "unmarshals a plain transport reply into a fresh struct in tests"
+    "PushEvent:yasyf/cc-slack": {
+      "as_of": "93f6d7ee467a",
+      "summary": "a channel thread's working status reaches Slack through the daemon's cached client"
     },
-    "PushEvent:yasyf/cc-inbox": {
-      "as_of": "55308ca548dc",
-      "summary": "answers a peer ask as root to its asker with no --lane"
+    "PushEvent:yasyf/cc-transcript": {
+      "as_of": "3e0a977b1e46",
+      "summary": "adds a Cursor IDE and Cloud Agent transcript provider"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "caa22a6facab",
-      "summary": "the cc-remote formula moves to v0.28.1"
+      "as_of": "02af0733d89e",
+      "summary": "the cc-slack formula moves to v0.20.238"
+    },
+    "PushEvent:yasyf/spawnllm": {
+      "as_of": "e4ac492cf734",
+      "summary": "adds a cursor-agent CLI backend across core, Rust, Python, and Go"
     }
   },
-  "generated_at": "2026-12-04T18:18:57Z",
+  "generated_at": "2026-12-05T18:22:40Z",
   "shipped": {
     "cc-notes@v0.77.1": {
       "summary": "uses native camelCase Cursor hook events and an api.sock fallback"
