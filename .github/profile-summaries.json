@@ -4,47 +4,47 @@
       "as_of": "2026-12-04",
       "summary": "branches to cut a lane's WAL back to journal-size-limit after each restart"
     },
+    "CreateEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-06",
+      "summary": "branches retro-hooks to point narrate_then_wait at the cc-present board"
+    },
     "CreateEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-03",
-      "summary": "branches a fix for a channel thread's working status reaching Slack"
+      "as_of": "2026-12-06",
+      "summary": "branches retro-hooks to refuse waits on a gate without an open card"
     },
     "PullRequestEvent:Forge-AI/litestream": {
-      "as_of": "2026-12-04",
-      "summary": "a finished sandsql L0 file leaves local disk once a higher level covers it"
+      "as_of": "2026-12-06",
+      "summary": "a sandsql sync answers before the compactions it owes; Close pays them first"
+    },
+    "PullRequestEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-06",
+      "summary": "narrate_then_wait points at the cc-present board and counts its pushes"
+    },
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-06",
+      "summary": "stops telling a session to drop sourced restrictions after compaction"
+    },
+    "PullRequestEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-06",
+      "summary": "refuses DM lines that name a gate as the wait without an open card"
     },
     "PushEvent:Forge-AI/litestream": {
-      "as_of": "92334530448e",
-      "summary": "a forked sandsql database never snapshots and compacts from its base"
+      "as_of": "f7ecc528460e",
+      "summary": "sandsql compaction tests open their replica before the database opens"
     },
-    "PushEvent:yasyf/captain-hook": {
-      "as_of": "9ddd1bd07085",
-      "summary": "tightens Cursor auto-detection and registers beforeShell and MCP hooks"
-    },
-    "PushEvent:yasyf/cc-remote": {
-      "as_of": "90d5783e6ec9",
-      "summary": "attach opens a recorded workspace in Rex or Orca, picked from the calling terminal"
-    },
-    "PushEvent:yasyf/cc-slack": {
-      "as_of": "93f6d7ee467a",
-      "summary": "a channel thread's working status reaches Slack through the daemon's cached client"
-    },
-    "PushEvent:yasyf/cc-transcript": {
-      "as_of": "3e0a977b1e46",
-      "summary": "adds a Cursor IDE and Cloud Agent transcript provider"
+    "PushEvent:yasyf/cc-notes": {
+      "as_of": "0484aa9fdfa9",
+      "summary": "capt-hook records owner chat orders and restores them after compaction"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "02af0733d89e",
-      "summary": "the cc-slack formula moves to v0.20.238"
-    },
-    "PushEvent:yasyf/spawnllm": {
-      "as_of": "e4ac492cf734",
-      "summary": "adds a cursor-agent CLI backend across core, Rust, Python, and Go"
+      "as_of": "01200e5bc978",
+      "summary": "the captain-hook formula moves to v12.121.101"
     }
   },
-  "generated_at": "2026-12-05T18:22:40Z",
+  "generated_at": "2026-12-06T18:10:13Z",
   "shipped": {
-    "cc-notes@v0.77.1": {
-      "summary": "uses native camelCase Cursor hook events and an api.sock fallback"
+    "cc-notes@v0.77.5": {
+      "summary": "stops telling a session to drop sourced restrictions after compaction"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
