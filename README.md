@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-05T18:22:47Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-06T07:59:43Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-04` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a finished sandsql L0 file leaves local disk once a higher level covers it
-- `2026-12-04` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a forked sandsql database never snapshots and compacts from its base
+- `2026-12-06` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-06` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-slack formula moves to v0.20.238
+- `2026-12-06` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-06` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-06` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a forked sandsql database never snapshots and compacts from its base
+- `2026-12-06` Discussed issues in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
+- `2026-12-06` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a finished sandsql L0 file leaves local disk once a higher level covers it
 - `2026-12-04` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches to cut a lane's WAL back to journal-size-limit after each restart
-- `2026-12-04` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-slack formula moves to v0.20.238
+- `2026-12-04` Was active in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
 - `2026-12-03` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a channel thread's working status reaches Slack through the daemon's cached client
 - `2026-12-03` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — branches a fix for a channel thread's working status reaching Slack
 - `2026-12-03` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — attach opens a recorded workspace in Rex or Orca, picked from the calling terminal
-- `2026-12-03` Pushed to [yasyf/cc-steer](https://github.com/yasyf/cc-steer)
-- `2026-12-03` Pushed to [yasyf/cc-transcript](https://github.com/yasyf/cc-transcript) — adds a Cursor IDE and Cloud Agent transcript provider
-- `2026-12-03` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — tightens Cursor auto-detection and registers beforeShell and MCP hooks
-- `2026-12-03` Pushed to [yasyf/cc-review](https://github.com/yasyf/cc-review)
-- `2026-12-03` Pushed to [yasyf/spawnllm](https://github.com/yasyf/spawnllm) — adds a cursor-agent CLI backend across core, Rust, Python, and Go
 
-**58,362 contributions in the last year**
+**58,415 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -123,9 +123,9 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-06` [cc-notes v0.77.2](https://github.com/yasyf/cc-notes/releases/tag/v0.77.2)
+- `2026-12-06` [captain-hook v12.121.101](https://github.com/yasyf/captain-hook/releases/tag/v12.121.101)
 - `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6) — attach finds a host Rex already lists by its nested host label
-- `2026-12-03` [captain-hook v12.121.99](https://github.com/yasyf/captain-hook/releases/tag/v12.121.99)
-- `2026-12-03` [cc-notes v0.77.1](https://github.com/yasyf/cc-notes/releases/tag/v0.77.1) — uses native camelCase Cursor hook events and an api.sock fallback
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
 - `2026-11-15` [cc-review v0.47.1](https://github.com/yasyf/cc-review/releases/tag/v0.47.1) — the channel server runs the plugin's own cc-review, never the PATH copy
 - `2026-11-05` [slop-cop v0.1.75](https://github.com/yasyf/slop-cop/releases/tag/v0.1.75) — releases on merge by tagging after autobump
