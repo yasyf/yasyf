@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-07T08:47:28Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-07T23:12:49Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
+- `2026-12-07` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a handed-over replica finds its position from the previous writer's last upload
+- `2026-12-07` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — plain-language ccx code search stops counting "of" or "a" as a word match
+- `2026-12-07` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — a root's post to a named drive binds nothing
+- `2026-12-07` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-07` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a local Cursor agent's exit record posts after its session binds another drive
+- `2026-12-07` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — branches to post a local Cursor agent's exit record after it rebinds
+- `2026-12-06` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-notes formula moves to v0.77.3
 - `2026-12-06` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — stops telling a session to drop sourced restrictions after compaction
-- `2026-12-06` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — capt-hook records owner chat orders and restores them after compaction
+- `2026-12-06` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — capt-hook checks the event type before reading its uuid in the queued-order scan
 - `2026-12-06` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — sandsql compaction tests open their replica before the database opens
-- `2026-12-06` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the captain-hook formula moves to v12.121.101
 - `2026-12-06` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — narrate_then_wait points at the cc-present board and counts its pushes
 - `2026-12-06` Created something new in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — branches retro-hooks to point narrate_then_wait at the cc-present board
-- `2026-12-06` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — refuses DM lines that name a gate as the wait without an open card
-- `2026-12-06` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — branches retro-hooks to refuse waits on a gate without an open card
-- `2026-12-06` Discussed issues in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
-- `2026-12-06` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a sandsql sync answers before the compactions it owes; Close pays them first
-- `2026-12-05` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches to cut a lane's WAL back to journal-size-limit after each restart
-- `2026-12-04` Was active in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
 
-**58,486 contributions in the last year**
+**58,523 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -66,6 +66,7 @@
 - [cc-runtime](https://github.com/yasyf/cc-runtime) — a runtime that hands Claude Code its harness-injected tools, AskUserQuestion and friends
 - [cc-interact](https://github.com/yasyf/cc-interact) — the human-in-the-loop agent/daemon/web framework, pulled out of cc-review
 - [cc-present](https://github.com/yasyf/cc-present) — ad-hoc live web artifacts for a session: approval boards and choices whose every click streams back to the agent
+- [cc-sketch](https://github.com/yasyf/cc-sketch) — Claude reads a codebase and draws one hand-drawn board of how the system works: a numbered main path, owned boundaries, and the catch
 - [cc-factory](https://github.com/yasyf/cc-factory) — a software factory where orchestrated agents plan, build, review, and ship
 - [cc-steer](https://github.com/yasyf/cc-steer) — learns how you steer Claude from past sessions, then does the steering for you
 - [cc-pane](https://github.com/yasyf/cc-pane) — one pane of glass over Claude Code and the whole cc-* toolbelt
@@ -124,7 +125,7 @@
 
 <!-- gh-profile:start:shipped -->
 - `2026-12-06` [cc-notes v0.77.5](https://github.com/yasyf/cc-notes/releases/tag/v0.77.5) — stops telling a session to drop sourced restrictions after compaction
-- `2026-12-06` [captain-hook v12.121.101](https://github.com/yasyf/captain-hook/releases/tag/v12.121.101)
+- `2026-12-06` [captain-hook v12.121.101](https://github.com/yasyf/captain-hook/releases/tag/v12.121.101) — narrate questions compare by key, not identity
 - `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6) — attach finds a host Rex already lists by its nested host label
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
 - `2026-11-15` [cc-review v0.47.1](https://github.com/yasyf/cc-review/releases/tag/v0.47.1) — the channel server runs the plugin's own cc-review, never the PATH copy
