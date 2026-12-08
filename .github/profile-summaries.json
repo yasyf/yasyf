@@ -1,54 +1,54 @@
 {
   "activity": {
-    "CreateEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-06",
-      "summary": "branches retro-hooks to point narrate_then_wait at the cc-present board"
-    },
-    "CreateEvent:yasyf/cc-skills": {
+    "CreateEvent:Forge-AI/litestream": {
       "as_of": "2026-12-07",
-      "summary": "branches to post a local Cursor agent's exit record after it rebinds"
+      "summary": "branches so a handed-over replica finds its position from the last upload"
     },
-    "PullRequestEvent:Forge-AI/litestream": {
+    "CreateEvent:yasyf/cc-context": {
       "as_of": "2026-12-07",
-      "summary": "a handed-over replica finds its position from the previous writer's last upload"
+      "summary": "branches to stop ccx code search matching stop words like \"of\" and \"a\""
     },
-    "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-06",
-      "summary": "narrate_then_wait points at the cc-present board and counts its pushes"
+    "CreateEvent:yasyf/cc-present": {
+      "as_of": "2026-12-08",
+      "summary": "branches so an agent CLI a Claude session launched never takes its board"
     },
-    "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-07",
-      "summary": "plain-language ccx code search stops counting \"of\" or \"a\" as a word match"
+    "CreateEvent:yasyf/cc-review": {
+      "as_of": "2026-12-08",
+      "summary": "branches so a bg session on a versioned Claude Code binary is its own window"
     },
-    "PullRequestEvent:yasyf/cc-inbox": {
-      "as_of": "2026-12-07",
-      "summary": "a root's post to a named drive binds nothing"
+    "PullRequestEvent:yasyf/cc-interact": {
+      "as_of": "2026-12-08",
+      "summary": "an agent CLI a Claude session launched is its own window"
     },
-    "PullRequestEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-06",
-      "summary": "stops telling a session to drop sourced restrictions after compaction"
+    "PullRequestEvent:yasyf/cc-present": {
+      "as_of": "2026-12-08",
+      "summary": "adds ui.page pack and arch maps from vendored cc-ui v0.2.0"
     },
-    "PullRequestEvent:yasyf/cc-skills": {
-      "as_of": "2026-12-07",
-      "summary": "a local Cursor agent's exit record posts after its session binds another drive"
+    "PullRequestEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-08",
+      "summary": "a channel's canvas is redrawn in its own tab, so a redraw never adds a tab"
     },
     "PushEvent:Forge-AI/litestream": {
-      "as_of": "f7ecc528460e",
-      "summary": "sandsql compaction tests open their replica before the database opens"
+      "as_of": "687ba91a2675",
+      "summary": "the reopen test asserts only the listing work, since close checkpoints the WAL"
     },
-    "PushEvent:yasyf/cc-notes": {
-      "as_of": "08b2245fd39b",
-      "summary": "capt-hook checks the event type before reading its uuid in the queued-order scan"
+    "PushEvent:yasyf/cc-context": {
+      "as_of": "b4b3fcd9739d",
+      "summary": "plain-language ccx code search stops counting \"of\" or \"a\" as a word match"
+    },
+    "PushEvent:yasyf/cc-slack": {
+      "as_of": "98eef16ec0b7",
+      "summary": "the transport hears every message in the channels it posted in"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "e9a69024575e",
-      "summary": "the cc-notes formula moves to v0.77.3"
+      "as_of": "6e09985af779",
+      "summary": "the cc-slack formula moves to v0.21.1"
     }
   },
-  "generated_at": "2026-12-07T23:12:49Z",
+  "generated_at": "2026-12-08T21:33:07Z",
   "shipped": {
-    "captain-hook@v12.121.101": {
-      "summary": "narrate questions compare by key, not identity"
+    "captain-hook@v12.121.102": {
+      "summary": "a hook in a bg session reads the session, never its pty host"
     },
     "cc-notes@v0.77.5": {
       "summary": "stops telling a session to drop sourced restrictions after compaction"
@@ -59,8 +59,8 @@
     "cc-remote@v0.28.6": {
       "summary": "attach finds a host Rex already lists by its nested host label"
     },
-    "cc-review@v0.47.1": {
-      "summary": "the channel server runs the plugin's own cc-review, never the PATH copy"
+    "cc-review@v0.47.2": {
+      "summary": "a bg session on a versioned Claude Code binary is its own window"
     },
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"

@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-08T02:27:58Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-08T21:33:12Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-08` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a handed-over replica finds its position from the previous writer's last upload
-- `2026-12-07` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — plain-language ccx code search stops counting "of" or "a" as a word match
-- `2026-12-07` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — a root's post to a named drive binds nothing
-- `2026-12-07` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
-- `2026-12-07` Pushed to [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
-- `2026-12-07` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a local Cursor agent's exit record posts after its session binds another drive
-- `2026-12-07` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — branches to post a local Cursor agent's exit record after it rebinds
-- `2026-12-06` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-notes formula moves to v0.77.3
-- `2026-12-06` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — stops telling a session to drop sourced restrictions after compaction
-- `2026-12-06` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — capt-hook checks the event type before reading its uuid in the queued-order scan
-- `2026-12-06` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — sandsql compaction tests open their replica before the database opens
-- `2026-12-06` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — narrate_then_wait points at the cc-present board and counts its pushes
+- `2026-12-08` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — adds ui.page pack and arch maps from vendored cc-ui v0.2.0
+- `2026-12-08` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a channel's canvas is redrawn in its own tab, so a redraw never adds a tab
+- `2026-12-08` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-08` Created something new in [yasyf/cc-present](https://github.com/yasyf/cc-present) — branches so an agent CLI a Claude session launched never takes its board
+- `2026-12-08` Worked on a pull request in [yasyf/cc-interact](https://github.com/yasyf/cc-interact) — an agent CLI a Claude session launched is its own window
+- `2026-12-08` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — the transport hears every message in the channels it posted in
+- `2026-12-08` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-slack formula moves to v0.21.1
+- `2026-12-08` Created something new in [yasyf/cc-review](https://github.com/yasyf/cc-review) — branches so a bg session on a versioned Claude Code binary is its own window
+- `2026-12-07` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — the reopen test asserts only the listing work, since close checkpoints the WAL
+- `2026-12-07` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches so a handed-over replica finds its position from the last upload
+- `2026-12-07` Pushed to [yasyf/cc-context](https://github.com/yasyf/cc-context) — plain-language ccx code search stops counting "of" or "a" as a word match
+- `2026-12-07` Created something new in [yasyf/cc-context](https://github.com/yasyf/cc-context) — branches to stop ccx code search matching stop words like "of" and "a"
 
-**58,535 contributions in the last year**
+**58,966 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -124,11 +124,11 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-08` [captain-hook v12.121.102](https://github.com/yasyf/captain-hook/releases/tag/v12.121.102) — a hook in a bg session reads the session, never its pty host
+- `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
 - `2026-12-06` [cc-notes v0.77.5](https://github.com/yasyf/cc-notes/releases/tag/v0.77.5) — stops telling a session to drop sourced restrictions after compaction
-- `2026-12-06` [captain-hook v12.121.101](https://github.com/yasyf/captain-hook/releases/tag/v12.121.101) — narrate questions compare by key, not identity
 - `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6) — attach finds a host Rex already lists by its nested host label
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
-- `2026-11-15` [cc-review v0.47.1](https://github.com/yasyf/cc-review/releases/tag/v0.47.1) — the channel server runs the plugin's own cc-review, never the PATH copy
 - `2026-11-05` [slop-cop v0.1.75](https://github.com/yasyf/slop-cop/releases/tag/v0.1.75) — releases on merge by tagging after autobump
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
