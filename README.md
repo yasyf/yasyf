@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-07T23:12:49Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-08T02:27:58Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,10 +28,11 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-07` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a handed-over replica finds its position from the previous writer's last upload
+- `2026-12-08` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — a handed-over replica finds its position from the previous writer's last upload
 - `2026-12-07` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — plain-language ccx code search stops counting "of" or "a" as a word match
 - `2026-12-07` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — a root's post to a named drive binds nothing
 - `2026-12-07` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-07` Pushed to [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
 - `2026-12-07` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a local Cursor agent's exit record posts after its session binds another drive
 - `2026-12-07` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — branches to post a local Cursor agent's exit record after it rebinds
 - `2026-12-06` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-notes formula moves to v0.77.3
@@ -39,9 +40,8 @@
 - `2026-12-06` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — capt-hook checks the event type before reading its uuid in the queued-order scan
 - `2026-12-06` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — sandsql compaction tests open their replica before the database opens
 - `2026-12-06` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — narrate_then_wait points at the cc-present board and counts its pushes
-- `2026-12-06` Created something new in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — branches retro-hooks to point narrate_then_wait at the cc-present board
 
-**58,523 contributions in the last year**
+**58,535 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
