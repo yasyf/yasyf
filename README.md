@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-08T21:33:12Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-09T11:52:00Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-08` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — adds ui.page pack and arch maps from vendored cc-ui v0.2.0
-- `2026-12-08` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a channel's canvas is redrawn in its own tab, so a redraw never adds a tab
-- `2026-12-08` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
-- `2026-12-08` Created something new in [yasyf/cc-present](https://github.com/yasyf/cc-present) — branches so an agent CLI a Claude session launched never takes its board
-- `2026-12-08` Worked on a pull request in [yasyf/cc-interact](https://github.com/yasyf/cc-interact) — an agent CLI a Claude session launched is its own window
-- `2026-12-08` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — the transport hears every message in the channels it posted in
-- `2026-12-08` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the cc-slack formula moves to v0.21.1
-- `2026-12-08` Created something new in [yasyf/cc-review](https://github.com/yasyf/cc-review) — branches so a bg session on a versioned Claude Code binary is its own window
-- `2026-12-07` Pushed to [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — the reopen test asserts only the listing work, since close checkpoints the WAL
-- `2026-12-07` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — branches so a handed-over replica finds its position from the last upload
-- `2026-12-07` Pushed to [yasyf/cc-context](https://github.com/yasyf/cc-context) — plain-language ccx code search stops counting "of" or "a" as a word match
-- `2026-12-07` Created something new in [yasyf/cc-context](https://github.com/yasyf/cc-context) — branches to stop ccx code search matching stop words like "of" and "a"
+- `2026-12-09` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-09` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a channel's canvas is redrawn in its own tab, so a redraw never adds a tab
+- `2026-12-09` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context)
+- `2026-12-09` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote)
+- `2026-12-09` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-09` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
+- `2026-12-09` Worked on a pull request in [yasyf/daemonkit](https://github.com/yasyf/daemonkit)
+- `2026-12-09` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — adds ui.page pack and arch maps from vendored cc-ui v0.2.0
+- `2026-12-09` Worked on a pull request in [yasyf/cc-orchestrate](https://github.com/yasyf/cc-orchestrate)
+- `2026-12-09` Worked on a pull request in [yasyf/cc-transcript](https://github.com/yasyf/cc-transcript)
+- `2026-12-09` Discussed issues in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-09` Discussed issues in [yasyf/cc-remote](https://github.com/yasyf/cc-remote)
 
-**58,966 contributions in the last year**
+**59,526 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -124,12 +124,12 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-08` [captain-hook v12.121.102](https://github.com/yasyf/captain-hook/releases/tag/v12.121.102) — a hook in a bg session reads the session, never its pty host
+- `2026-12-09` [cc-notes v0.82.1](https://github.com/yasyf/cc-notes/releases/tag/v0.82.1)
+- `2026-12-09` [cc-remote v0.28.8](https://github.com/yasyf/cc-remote/releases/tag/v0.28.8)
+- `2026-12-09` [captain-hook v12.122.5](https://github.com/yasyf/captain-hook/releases/tag/v12.122.5)
+- `2026-12-09` [slop-cop v0.1.77](https://github.com/yasyf/slop-cop/releases/tag/v0.1.77)
 - `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
-- `2026-12-06` [cc-notes v0.77.5](https://github.com/yasyf/cc-notes/releases/tag/v0.77.5) — stops telling a session to drop sourced restrictions after compaction
-- `2026-12-03` [cc-remote v0.28.6](https://github.com/yasyf/cc-remote/releases/tag/v0.28.6) — attach finds a host Rex already lists by its nested host label
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
-- `2026-11-05` [slop-cop v0.1.75](https://github.com/yasyf/slop-cop/releases/tag/v0.1.75) — releases on merge by tagging after autobump
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
 
@@ -144,11 +144,11 @@
 
 <!-- gh-profile:start:languages -->
 ```text
-Go          ████████████████████   46%
+Go          ████████████████████   44%
 Python      ███████████████░░░░░   33%
 Rust        ███░░░░░░░░░░░░░░░░░    6%
 Swift       ███░░░░░░░░░░░░░░░░░    6%
-TypeScript  ██░░░░░░░░░░░░░░░░░░    4%
+TypeScript  ███░░░░░░░░░░░░░░░░░    6%
 JavaScript  █░░░░░░░░░░░░░░░░░░░    2%
 Ruby        █░░░░░░░░░░░░░░░░░░░    2%
 ```
