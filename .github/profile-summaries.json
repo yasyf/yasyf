@@ -1,63 +1,59 @@
 {
   "activity": {
-    "CreateEvent:Forge-AI/litestream": {
-      "as_of": "2026-12-07",
-      "summary": "branches so a handed-over replica finds its position from the last upload"
+    "CreateEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-09",
+      "summary": "branches so a compaction restore part written under one lock never comes back"
     },
-    "CreateEvent:yasyf/cc-context": {
-      "as_of": "2026-12-07",
-      "summary": "branches to stop ccx code search matching stop words like \"of\" and \"a\""
+    "PullRequestEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-09",
+      "summary": "a judge that fails open allows one action on an unchecked ticket"
     },
-    "CreateEvent:yasyf/cc-present": {
-      "as_of": "2026-12-08",
-      "summary": "branches so an agent CLI a Claude session launched never takes its board"
+    "PullRequestEvent:yasyf/cc-context": {
+      "as_of": "2026-12-09",
+      "summary": "semsearch serves match-answers from a warm resident process"
     },
-    "CreateEvent:yasyf/cc-review": {
-      "as_of": "2026-12-08",
-      "summary": "branches so a bg session on a versioned Claude Code binary is its own window"
-    },
-    "PullRequestEvent:yasyf/cc-interact": {
-      "as_of": "2026-12-08",
-      "summary": "an agent CLI a Claude session launched is its own window"
-    },
-    "PullRequestEvent:yasyf/cc-present": {
-      "as_of": "2026-12-08",
-      "summary": "adds ui.page pack and arch maps from vendored cc-ui v0.2.0"
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-09",
+      "summary": "the compaction restore opens with the markdown files the session wrote"
     },
     "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-08",
-      "summary": "a channel's canvas is redrawn in its own tab, so a redraw never adds a tab"
+      "as_of": "2026-12-09",
+      "summary": "permission checks call the recorded cc-slack artifact, not the bash wrapper"
     },
-    "PushEvent:Forge-AI/litestream": {
-      "as_of": "687ba91a2675",
-      "summary": "the reopen test asserts only the listing work, since close checkpoints the WAL"
+    "PullRequestEvent:yasyf/cc-unichat": {
+      "as_of": "2026-12-09",
+      "summary": "Cursor VMs for the repo come with uv, bun and current git"
     },
-    "PushEvent:yasyf/cc-context": {
-      "as_of": "b4b3fcd9739d",
-      "summary": "plain-language ccx code search stops counting \"of\" or \"a\" as a word match"
+    "PullRequestEvent:yasyf/spawnllm": {
+      "as_of": "2026-12-09",
+      "summary": "decide reads the Keychain key once per process"
     },
     "PushEvent:yasyf/cc-slack": {
-      "as_of": "98eef16ec0b7",
-      "summary": "the transport hears every message in the channels it posted in"
+      "as_of": "3e22f6987b5f",
+      "summary": "folds sub-minute CI jobs and warms the release cache only on module change"
+    },
+    "PushEvent:yasyf/cc-transcript": {
+      "as_of": "e62da6399b7a",
+      "summary": "CI folds ubuntu packaging into core-library and cross-builds the Intel wheel"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "6e09985af779",
-      "summary": "the cc-slack formula moves to v0.21.1"
+      "as_of": "162bf0ed5ca0",
+      "summary": "the captain-hook formula moves to v12.122.5"
     }
   },
-  "generated_at": "2026-12-08T21:33:07Z",
+  "generated_at": "2026-12-10T00:21:02Z",
   "shipped": {
-    "captain-hook@v12.121.102": {
-      "summary": "a hook in a bg session reads the session, never its pty host"
+    "captain-hook@v12.122.10": {
+      "summary": "a judge that fails open allows one action on an unchecked ticket"
     },
-    "cc-notes@v0.77.5": {
-      "summary": "stops telling a session to drop sourced restrictions after compaction"
+    "cc-notes@v0.82.6": {
+      "summary": "the compaction restore opens with the markdown files the session wrote"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.6": {
-      "summary": "attach finds a host Rex already lists by its nested host label"
+    "cc-remote@v0.28.9": {
+      "summary": "a step on a Boat box rides through an error the Boat API sends mid-attach"
     },
     "cc-review@v0.47.2": {
       "summary": "a bg session on a versioned Claude Code binary is its own window"
@@ -65,8 +61,8 @@
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"
     },
-    "slop-cop@v0.1.75": {
-      "summary": "releases on merge by tagging after autobump"
+    "slop-cop@v0.1.77": {
+      "summary": "push CI skips what the PR already graded; Guides render stops cancelling itself"
     }
   },
   "version": 1
