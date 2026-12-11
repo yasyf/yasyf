@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-10T00:21:02Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-11T02:51:27Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-09` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — a judge that fails open allows one action on an unchecked ticket
-- `2026-12-09` Discussed issues in [yasyf/cc-context](https://github.com/yasyf/cc-context)
-- `2026-12-09` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — Cursor VMs for the repo come with uv, bun and current git
-- `2026-12-09` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — semsearch serves match-answers from a warm resident process
-- `2026-12-09` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
-- `2026-12-09` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — the compaction restore opens with the markdown files the session wrote
-- `2026-12-09` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — permission checks call the recorded cc-slack artifact, not the bash wrapper
-- `2026-12-09` Worked on a pull request in [yasyf/spawnllm](https://github.com/yasyf/spawnllm) — decide reads the Keychain key once per process
-- `2026-12-09` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — the captain-hook formula moves to v12.122.5
-- `2026-12-09` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — branches so a compaction restore part written under one lock never comes back
-- `2026-12-09` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — folds sub-minute CI jobs and warms the release cache only on module change
-- `2026-12-09` Pushed to [yasyf/cc-transcript](https://github.com/yasyf/cc-transcript) — CI folds ubuntu packaging into core-library and cross-builds the Intel wheel
+- `2026-12-10` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — sync pushes new refs first in bounded batches
+- `2026-12-10` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — permission prompts show Jev the message an edit or delete replaces
+- `2026-12-10` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a brief's grant= counts however long the lane has run
+- `2026-12-10` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — adds the changelog entry for single-add answer recording
+- `2026-12-10` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-10` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-10` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — the site pins cc-ui v0.4.5, whose task timelines draw each axis time once
+- `2026-12-10` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-10` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.5 draws each task-axis time once on short spans
+- `2026-12-10` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
+- `2026-12-10` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — an undo during an open run lands in that run's inbox
+- `2026-12-10` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.4 says "First 50 calls" while more run steps remain
 
-**59,702 contributions in the last year**
+**59,510 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -72,6 +72,8 @@
 - [cc-pane](https://github.com/yasyf/cc-pane) — one pane of glass over Claude Code and the whole cc-* toolbelt
 - [cc-remote](https://github.com/yasyf/cc-remote) — remote agent workspaces, ready with your tools: boat.dev, Sprites, and Namespace backends behind one provider contract
 - [cc-slack](https://github.com/yasyf/cc-slack) — Slack for Claude Code sessions: post as you, watch threads, and take steering from your DMs
+- [cc-unichat](https://github.com/yasyf/cc-unichat) — one Slack front for Claude Code lanes
+- [cc-ui](https://github.com/yasyf/cc-ui) — dynamic agent pages: the block vocabulary, renderer, and screenshot tool cc-unichat embeds
 - [cc-sudo](https://github.com/yasyf/cc-sudo) — sudo for Claude Code: one Touch ID tap per privileged command
 - [cc-patch](https://github.com/yasyf/cc-patch) — fast mode for Claude Code's delegated agents, re-applied automatically on every spawn, now with local packs and replace sites
 
@@ -124,10 +126,10 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-09` [captain-hook v12.122.10](https://github.com/yasyf/captain-hook/releases/tag/v12.122.10) — a judge that fails open allows one action on an unchecked ticket
-- `2026-12-09` [cc-notes v0.82.6](https://github.com/yasyf/cc-notes/releases/tag/v0.82.6) — the compaction restore opens with the markdown files the session wrote
-- `2026-12-09` [cc-remote v0.28.9](https://github.com/yasyf/cc-remote/releases/tag/v0.28.9) — a step on a Boat box rides through an error the Boat API sends mid-attach
-- `2026-12-09` [slop-cop v0.1.77](https://github.com/yasyf/slop-cop/releases/tag/v0.1.77) — push CI skips what the PR already graded; Guides render stops cancelling itself
+- `2026-12-10` [cc-notes v0.82.21](https://github.com/yasyf/cc-notes/releases/tag/v0.82.21) — sync pushes new refs first in bounded batches
+- `2026-12-10` [captain-hook v12.122.18](https://github.com/yasyf/captain-hook/releases/tag/v12.122.18) — the prompt_origin module loads in Claude Code
+- `2026-12-10` [cc-remote v0.28.11](https://github.com/yasyf/cc-remote/releases/tag/v0.28.11) — destroy ends once Boat accepts the delete, not when its data is erased
+- `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
 - `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
@@ -144,8 +146,8 @@
 
 <!-- gh-profile:start:languages -->
 ```text
-Go          ████████████████████   44%
-Python      ████████████████░░░░   35%
+Go          ████████████████████   46%
+Python      ███████████████░░░░░   33%
 Rust        ███░░░░░░░░░░░░░░░░░    6%
 Swift       ███░░░░░░░░░░░░░░░░░    6%
 TypeScript  ██░░░░░░░░░░░░░░░░░░    4%

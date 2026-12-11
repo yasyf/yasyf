@@ -1,59 +1,51 @@
 {
   "activity": {
-    "CreateEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-09",
-      "summary": "branches so a compaction restore part written under one lock never comes back"
-    },
-    "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-09",
-      "summary": "a judge that fails open allows one action on an unchecked ticket"
-    },
-    "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-09",
-      "summary": "semsearch serves match-answers from a warm resident process"
-    },
     "PullRequestEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-09",
-      "summary": "the compaction restore opens with the markdown files the session wrote"
+      "as_of": "2026-12-10",
+      "summary": "sync pushes new refs first in bounded batches"
     },
     "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-09",
-      "summary": "permission checks call the recorded cc-slack artifact, not the bash wrapper"
+      "as_of": "2026-12-10",
+      "summary": "permission prompts show Jev the message an edit or delete replaces"
+    },
+    "PullRequestEvent:yasyf/cc-ui": {
+      "as_of": "2026-12-10",
+      "summary": "v0.4.5 draws each task-axis time once on short spans"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-09",
-      "summary": "Cursor VMs for the repo come with uv, bun and current git"
+      "as_of": "2026-12-10",
+      "summary": "the site pins cc-ui v0.4.5, whose task timelines draw each axis time once"
     },
-    "PullRequestEvent:yasyf/spawnllm": {
-      "as_of": "2026-12-09",
-      "summary": "decide reads the Keychain key once per process"
+    "PushEvent:yasyf/cc-notes": {
+      "as_of": "e4a29231f341",
+      "summary": "adds the changelog entry for single-add answer recording"
     },
     "PushEvent:yasyf/cc-slack": {
-      "as_of": "3e22f6987b5f",
-      "summary": "folds sub-minute CI jobs and warms the release cache only on module change"
+      "as_of": "9dd58f3c59ff",
+      "summary": "a brief's grant= counts however long the lane has run"
     },
-    "PushEvent:yasyf/cc-transcript": {
-      "as_of": "e62da6399b7a",
-      "summary": "CI folds ubuntu packaging into core-library and cross-builds the Intel wheel"
+    "PushEvent:yasyf/cc-ui": {
+      "as_of": "2a8c529b55b8",
+      "summary": "v0.4.4 says \"First 50 calls\" while more run steps remain"
     },
-    "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "162bf0ed5ca0",
-      "summary": "the captain-hook formula moves to v12.122.5"
+    "PushEvent:yasyf/cc-unichat": {
+      "as_of": "20aa0dee70f6",
+      "summary": "an undo during an open run lands in that run's inbox"
     }
   },
-  "generated_at": "2026-12-10T00:21:02Z",
+  "generated_at": "2026-12-11T02:51:27Z",
   "shipped": {
-    "captain-hook@v12.122.10": {
-      "summary": "a judge that fails open allows one action on an unchecked ticket"
+    "captain-hook@v12.122.18": {
+      "summary": "the prompt_origin module loads in Claude Code"
     },
-    "cc-notes@v0.82.6": {
-      "summary": "the compaction restore opens with the markdown files the session wrote"
+    "cc-notes@v0.82.21": {
+      "summary": "sync pushes new refs first in bounded batches"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.9": {
-      "summary": "a step on a Boat box rides through an error the Boat API sends mid-attach"
+    "cc-remote@v0.28.11": {
+      "summary": "destroy ends once Boat accepts the delete, not when its data is erased"
     },
     "cc-review@v0.47.2": {
       "summary": "a bg session on a versioned Claude Code binary is its own window"
@@ -61,8 +53,8 @@
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"
     },
-    "slop-cop@v0.1.77": {
-      "summary": "push CI skips what the PR already graded; Guides render stops cancelling itself"
+    "slop-cop@v0.1.78": {
+      "summary": "CI releases only on shipped paths and drops per-push macOS tests"
     }
   },
   "version": 1
