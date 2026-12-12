@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-11T02:51:27Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-12T02:49:23Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-10` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — sync pushes new refs first in bounded batches
-- `2026-12-10` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — permission prompts show Jev the message an edit or delete replaces
-- `2026-12-10` Pushed to [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — a brief's grant= counts however long the lane has run
-- `2026-12-10` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — adds the changelog entry for single-add answer recording
-- `2026-12-10` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
-- `2026-12-10` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-10` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — the site pins cc-ui v0.4.5, whose task timelines draw each axis time once
-- `2026-12-10` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-10` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.5 draws each task-axis time once on short spans
-- `2026-12-10` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-10` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — an undo during an open run lands in that run's inbox
-- `2026-12-10` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.4 says "First 50 calls" while more run steps remain
+- `2026-12-12` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes duplicated cci/ccu code, 12,091 to 12,038 lines
+- `2026-12-12` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.7 prints decision stories and uncaps tall system-map diagrams
+- `2026-12-12` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-11` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-11` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — tests expect the lane told of an exhausted send and a refused edit
+- `2026-12-11` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — tests share Chromium across files and sync paint before OOPIF clicks
+- `2026-12-11` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-11` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-inbox formula to v0.62.24
+- `2026-12-11` Created something new in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
+- `2026-12-11` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — the channel test builds its PR refs with Repo "o/r"
+- `2026-12-11` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-11` Pushed to [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — orca drops the cci subscribe step from launch guidance
 
-**59,510 contributions in the last year**
+**59,711 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -126,7 +126,7 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-10` [cc-notes v0.82.21](https://github.com/yasyf/cc-notes/releases/tag/v0.82.21) — sync pushes new refs first in bounded batches
+- `2026-12-11` [cc-notes v0.82.25](https://github.com/yasyf/cc-notes/releases/tag/v0.82.25) — keeps deferred notices off automated prompts
 - `2026-12-10` [captain-hook v12.122.18](https://github.com/yasyf/captain-hook/releases/tag/v12.122.18) — the prompt_origin module loads in Claude Code
 - `2026-12-10` [cc-remote v0.28.11](https://github.com/yasyf/cc-remote/releases/tag/v0.28.11) — destroy ends once Boat accepts the delete, not when its data is erased
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests

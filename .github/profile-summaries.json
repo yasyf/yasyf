@@ -1,45 +1,41 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-10",
-      "summary": "sync pushes new refs first in bounded batches"
-    },
-    "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-10",
-      "summary": "permission prompts show Jev the message an edit or delete replaces"
-    },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-10",
-      "summary": "v0.4.5 draws each task-axis time once on short spans"
+      "as_of": "2026-12-12",
+      "summary": "v0.4.7 prints decision stories and uncaps tall system-map diagrams"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-10",
-      "summary": "the site pins cc-ui v0.4.5, whose task timelines draw each axis time once"
+      "as_of": "2026-12-12",
+      "summary": "removes duplicated cci/ccu code, 12,091 to 12,038 lines"
     },
-    "PushEvent:yasyf/cc-notes": {
-      "as_of": "e4a29231f341",
-      "summary": "adds the changelog entry for single-add answer recording"
+    "PushEvent:yasyf/cc-inbox": {
+      "as_of": "3de92d92b522",
+      "summary": "the channel test builds its PR refs with Repo \"o/r\""
     },
-    "PushEvent:yasyf/cc-slack": {
-      "as_of": "9dd58f3c59ff",
-      "summary": "a brief's grant= counts however long the lane has run"
+    "PushEvent:yasyf/cc-skills": {
+      "as_of": "961e26fa2008",
+      "summary": "orca drops the cci subscribe step from launch guidance"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "2a8c529b55b8",
-      "summary": "v0.4.4 says \"First 50 calls\" while more run steps remain"
+      "as_of": "04dd612e5458",
+      "summary": "tests share Chromium across files and sync paint before OOPIF clicks"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "20aa0dee70f6",
-      "summary": "an undo during an open run lands in that run's inbox"
+      "as_of": "2574052928b7",
+      "summary": "tests expect the lane told of an exhausted send and a refused edit"
+    },
+    "PushEvent:yasyf/homebrew-tap": {
+      "as_of": "280975bdb9a4",
+      "summary": "bumps the cc-inbox formula to v0.62.24"
     }
   },
-  "generated_at": "2026-12-11T02:51:27Z",
+  "generated_at": "2026-12-12T02:49:23Z",
   "shipped": {
     "captain-hook@v12.122.18": {
       "summary": "the prompt_origin module loads in Claude Code"
     },
-    "cc-notes@v0.82.21": {
-      "summary": "sync pushes new refs first in bounded batches"
+    "cc-notes@v0.82.25": {
+      "summary": "keeps deferred notices off automated prompts"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
