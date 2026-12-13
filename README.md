@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-12T09:51:26Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-13T01:28:46Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,19 +29,19 @@
 
 <!-- gh-profile:start:activity -->
 - `2026-12-12` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes duplicated cci/ccu code, 12,091 to 12,038 lines
-- `2026-12-12` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — v0.4.7 prints decision stories and uncaps tall system-map diagrams
-- `2026-12-11` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — tests expect the lane told of an exhausted send and a refused edit
-- `2026-12-11` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-11` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — tests share Chromium across files and sync paint before OOPIF clicks
-- `2026-12-11` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-11` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — the channel test builds its PR refs with Repo "o/r"
+- `2026-12-12` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-12` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-12` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes Slack canvas mirroring while preserving replay
+- `2026-12-12` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — system-map clears .printing before measuring and stabilizes print test widths
 - `2026-12-11` Created something new in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
-- `2026-12-11` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
-- `2026-12-11` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
-- `2026-12-11` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-inbox formula to v0.62.24
-- `2026-12-11` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-11` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — fixes red main: tool-list ceiling, test setups and supervisor PATH checks
+- `2026-12-11` Pushed to [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — orca launches cursor-local lanes without a drive or subscription
+- `2026-12-10` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-notes formula to v0.82.21
+- `2026-12-10` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-10` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-10` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — tests an upsert retrying an owed withdrawal and a submit lifting the hold
 
-**59,736 contributions in the last year**
+**59,743 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>

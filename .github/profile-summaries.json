@@ -1,35 +1,35 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-12",
-      "summary": "v0.4.7 prints decision stories and uncaps tall system-map diagrams"
-    },
     "PullRequestEvent:yasyf/cc-unichat": {
       "as_of": "2026-12-12",
       "summary": "removes duplicated cci/ccu code, 12,091 to 12,038 lines"
     },
     "PushEvent:yasyf/cc-inbox": {
-      "as_of": "3de92d92b522",
-      "summary": "the channel test builds its PR refs with Repo \"o/r\""
+      "as_of": "dc6bb6e71757",
+      "summary": "fixes red main: tool-list ceiling, test setups and supervisor PATH checks"
+    },
+    "PushEvent:yasyf/cc-present": {
+      "as_of": "aac4ad06053d",
+      "summary": "tests an upsert retrying an owed withdrawal and a submit lifting the hold"
     },
     "PushEvent:yasyf/cc-skills": {
-      "as_of": "961e26fa2008",
-      "summary": "orca drops the cci subscribe step from launch guidance"
+      "as_of": "ea6048d74bd0",
+      "summary": "orca launches cursor-local lanes without a drive or subscription"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "04dd612e5458",
-      "summary": "tests share Chromium across files and sync paint before OOPIF clicks"
+      "as_of": "54e479f041bb",
+      "summary": "system-map clears .printing before measuring and stabilizes print test widths"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "2574052928b7",
-      "summary": "tests expect the lane told of an exhausted send and a refused edit"
+      "as_of": "7f1f7827514a",
+      "summary": "removes Slack canvas mirroring while preserving replay"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "280975bdb9a4",
-      "summary": "bumps the cc-inbox formula to v0.62.24"
+      "as_of": "34483ad7229e",
+      "summary": "bumps the cc-notes formula to v0.82.21"
     }
   },
-  "generated_at": "2026-12-12T02:49:23Z",
+  "generated_at": "2026-12-13T01:28:46Z",
   "shipped": {
     "captain-hook@v12.122.18": {
       "summary": "the prompt_origin module loads in Claude Code"
