@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-13T01:28:46Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-13T04:48:16Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -41,7 +41,7 @@
 - `2026-12-10` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
 - `2026-12-10` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — tests an upsert retrying an owed withdrawal and a submit lifting the hold
 
-**59,743 contributions in the last year**
+**59,748 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
