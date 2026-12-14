@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-13T04:48:16Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-14T01:18:06Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,16 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-12` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes duplicated cci/ccu code, 12,091 to 12,038 lines
-- `2026-12-12` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-12` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-12` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes Slack canvas mirroring while preserving replay
-- `2026-12-12` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — system-map clears .printing before measuring and stabilizes print test widths
-- `2026-12-11` Created something new in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
-- `2026-12-11` Pushed to [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — fixes red main: tool-list ceiling, test setups and supervisor PATH checks
-- `2026-12-11` Pushed to [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — orca launches cursor-local lanes without a drive or subscription
-- `2026-12-10` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-notes formula to v0.82.21
-- `2026-12-10` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
-- `2026-12-10` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
-- `2026-12-10` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — tests an upsert retrying an owed withdrawal and a submit lifting the hold
+- `2026-12-14` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — a code item's check reads CI on the pushed head
+- `2026-12-13` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.14
+- `2026-12-13` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — orders idle spares before the PoolClaim cancel tests
+- `2026-12-13` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-13` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-13` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — clones local checkouts from lock-free prepared APFS trees
+- `2026-12-13` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-13` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — releases a canceled or failed warm spare without destroying another owner's
 
-**59,748 contributions in the last year**
+**59,914 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -126,9 +122,9 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-13` [cc-remote v0.28.14](https://github.com/yasyf/cc-remote/releases/tag/v0.28.14) — a canceled or failed warm spare no longer destroys another owner's, and Boat spares stay running
 - `2026-12-11` [cc-notes v0.82.25](https://github.com/yasyf/cc-notes/releases/tag/v0.82.25) — keeps deferred notices off automated prompts
 - `2026-12-10` [captain-hook v12.122.18](https://github.com/yasyf/captain-hook/releases/tag/v12.122.18) — the prompt_origin module loads in Claude Code
-- `2026-12-10` [cc-remote v0.28.11](https://github.com/yasyf/cc-remote/releases/tag/v0.28.11) — destroy ends once Boat accepts the delete, not when its data is erased
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
 - `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run

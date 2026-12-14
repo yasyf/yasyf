@@ -1,35 +1,27 @@
 {
   "activity": {
+    "PullRequestEvent:yasyf/cc-remote": {
+      "as_of": "2026-12-13",
+      "summary": "orders idle spares before the PoolClaim cancel tests"
+    },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-12",
-      "summary": "removes duplicated cci/ccu code, 12,091 to 12,038 lines"
+      "as_of": "2026-12-14",
+      "summary": "a code item's check reads CI on the pushed head"
     },
-    "PushEvent:yasyf/cc-inbox": {
-      "as_of": "dc6bb6e71757",
-      "summary": "fixes red main: tool-list ceiling, test setups and supervisor PATH checks"
-    },
-    "PushEvent:yasyf/cc-present": {
-      "as_of": "aac4ad06053d",
-      "summary": "tests an upsert retrying an owed withdrawal and a submit lifting the hold"
-    },
-    "PushEvent:yasyf/cc-skills": {
-      "as_of": "ea6048d74bd0",
-      "summary": "orca launches cursor-local lanes without a drive or subscription"
-    },
-    "PushEvent:yasyf/cc-ui": {
-      "as_of": "54e479f041bb",
-      "summary": "system-map clears .printing before measuring and stabilizes print test widths"
+    "PushEvent:yasyf/cc-remote": {
+      "as_of": "52433ba38da7",
+      "summary": "releases a canceled or failed warm spare without destroying another owner's"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "7f1f7827514a",
-      "summary": "removes Slack canvas mirroring while preserving replay"
+      "as_of": "72a1aabfc604",
+      "summary": "clones local checkouts from lock-free prepared APFS trees"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "34483ad7229e",
-      "summary": "bumps the cc-notes formula to v0.82.21"
+      "as_of": "0cdb1f5b63d9",
+      "summary": "bumps the cc-remote formula to v0.28.14"
     }
   },
-  "generated_at": "2026-12-13T01:28:46Z",
+  "generated_at": "2026-12-14T01:18:06Z",
   "shipped": {
     "captain-hook@v12.122.18": {
       "summary": "the prompt_origin module loads in Claude Code"
@@ -40,8 +32,8 @@
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.11": {
-      "summary": "destroy ends once Boat accepts the delete, not when its data is erased"
+    "cc-remote@v0.28.14": {
+      "summary": "a canceled or failed warm spare no longer destroys another owner's, and Boat spares stay running"
     },
     "cc-review@v0.47.2": {
       "summary": "a bg session on a versioned Claude Code binary is its own window"
