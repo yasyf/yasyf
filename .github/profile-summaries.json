@@ -1,27 +1,19 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/cc-remote": {
-      "as_of": "2026-12-13",
-      "summary": "orders idle spares before the PoolClaim cancel tests"
-    },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-14",
-      "summary": "a code item's check reads CI on the pushed head"
+      "as_of": "2026-12-15",
+      "summary": "removes the launch record feature"
     },
     "PushEvent:yasyf/cc-remote": {
-      "as_of": "52433ba38da7",
-      "summary": "releases a canceled or failed warm spare without destroying another owner's"
+      "as_of": "026f504dc37e",
+      "summary": "orders idle spares before the PoolClaim cancel tests"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "72a1aabfc604",
-      "summary": "clones local checkouts from lock-free prepared APFS trees"
-    },
-    "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "0cdb1f5b63d9",
-      "summary": "bumps the cc-remote formula to v0.28.14"
+      "as_of": "dec40c0c2d11",
+      "summary": "passes captureBeyondViewport only when the clip exceeds the viewport"
     }
   },
-  "generated_at": "2026-12-14T01:18:06Z",
+  "generated_at": "2026-12-15T07:01:57Z",
   "shipped": {
     "captain-hook@v12.122.18": {
       "summary": "the prompt_origin module loads in Claude Code"
@@ -32,8 +24,8 @@
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.14": {
-      "summary": "a canceled or failed warm spare no longer destroys another owner's, and Boat spares stay running"
+    "cc-remote@v0.28.15": {
+      "summary": "disables auto-stop on idle pool spares until a warm claim"
     },
     "cc-review@v0.47.2": {
       "summary": "a bg session on a versioned Claude Code binary is its own window"

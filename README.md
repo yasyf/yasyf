@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-14T01:18:06Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-15T07:01:57Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,16 +28,14 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-14` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — a code item's check reads CI on the pushed head
-- `2026-12-13` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.14
-- `2026-12-13` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — orders idle spares before the PoolClaim cancel tests
-- `2026-12-13` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-13` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-13` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — clones local checkouts from lock-free prepared APFS trees
-- `2026-12-13` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-13` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — releases a canceled or failed warm spare without destroying another owner's
+- `2026-12-15` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes the launch record feature
+- `2026-12-15` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-14` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-14` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — passes captureBeyondViewport only when the clip exceeds the viewport
+- `2026-12-14` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-13` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — orders idle spares before the PoolClaim cancel tests
 
-**59,914 contributions in the last year**
+**59,995 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -122,7 +120,7 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-13` [cc-remote v0.28.14](https://github.com/yasyf/cc-remote/releases/tag/v0.28.14) — a canceled or failed warm spare no longer destroys another owner's, and Boat spares stay running
+- `2026-12-14` [cc-remote v0.28.15](https://github.com/yasyf/cc-remote/releases/tag/v0.28.15) — disables auto-stop on idle pool spares until a warm claim
 - `2026-12-11` [cc-notes v0.82.25](https://github.com/yasyf/cc-notes/releases/tag/v0.82.25) — keeps deferred notices off automated prompts
 - `2026-12-10` [captain-hook v12.122.18](https://github.com/yasyf/captain-hook/releases/tag/v12.122.18) — the prompt_origin module loads in Claude Code
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
