@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T04:33:59Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T19:39:02Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,15 +28,17 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-15` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-15` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes the launch record feature
-- `2026-12-15` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — caps the line budget at the measured 14,449 lines
-- `2026-12-15` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-15` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-14` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.15
-- `2026-12-14` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — trims the boat spare-TTL change to minimal plumbing and fixture tests
+- `2026-12-16` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps gate scans flat across held runs
+- `2026-12-16` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — closes the authoring and rendering gaps found while using 0.5, shipping 0.6.0
+- `2026-12-16` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — opens a bare cc-ui page file with `cc-present show <file.json>`
+- `2026-12-16` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-16` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — reuses hosts.reachable instead of a duplicate walk
+- `2026-12-16` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — points agents at the demo skill for PR videos and project demo pages
+- `2026-12-16` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a demo video on every PR and a live cc-ui page per project
+- `2026-12-16` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-16` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — checks Stop permission_mode directly and passes through when cron is unavailable
 
-**60,409 contributions in the last year**
+**60,814 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -121,9 +123,9 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-16` [cc-notes v0.82.26](https://github.com/yasyf/cc-notes/releases/tag/v0.82.26) — requires a recurring wake on Stop while session commitments remain open
+- `2026-12-16` [captain-hook v12.122.19](https://github.com/yasyf/captain-hook/releases/tag/v12.122.19) — testing Input gains session_crons, threaded into Stop events
 - `2026-12-14` [cc-remote v0.28.15](https://github.com/yasyf/cc-remote/releases/tag/v0.28.15) — disables auto-stop on idle pool spares until a warm claim
-- `2026-12-11` [cc-notes v0.82.25](https://github.com/yasyf/cc-notes/releases/tag/v0.82.25) — keeps deferred notices off automated prompts
-- `2026-12-10` [captain-hook v12.122.18](https://github.com/yasyf/captain-hook/releases/tag/v12.122.18) — the prompt_origin module loads in Claude Code
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
 - `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run

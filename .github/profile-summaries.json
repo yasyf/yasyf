@@ -1,29 +1,41 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-15",
-      "summary": "removes the launch record feature"
+    "PullRequestEvent:yasyf/cc-present": {
+      "as_of": "2026-12-16",
+      "summary": "opens a bare cc-ui page file with `cc-present show <file.json>`"
     },
-    "PushEvent:yasyf/cc-remote": {
-      "as_of": "79052ae2f6e0",
-      "summary": "trims the boat spare-TTL change to minimal plumbing and fixture tests"
+    "PullRequestEvent:yasyf/cc-skills": {
+      "as_of": "2026-12-16",
+      "summary": "a demo video on every PR and a live cc-ui page per project"
+    },
+    "PullRequestEvent:yasyf/cc-ui": {
+      "as_of": "2026-12-16",
+      "summary": "closes the authoring and rendering gaps found while using 0.5, shipping 0.6.0"
+    },
+    "PullRequestEvent:yasyf/cc-unichat": {
+      "as_of": "2026-12-16",
+      "summary": "keeps gate scans flat across held runs"
+    },
+    "PushEvent:yasyf/cc-notes": {
+      "as_of": "8710dc681f91",
+      "summary": "checks Stop permission_mode directly and passes through when cron is unavailable"
+    },
+    "PushEvent:yasyf/cc-present": {
+      "as_of": "e19b33b54ba8",
+      "summary": "points agents at the demo skill for PR videos and project demo pages"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "1bcc076558d1",
-      "summary": "caps the line budget at the measured 14,449 lines"
-    },
-    "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "65ed4ae5ea5c",
-      "summary": "bumps the cc-remote formula to v0.28.15"
+      "as_of": "636beeafacf9",
+      "summary": "reuses hosts.reachable instead of a duplicate walk"
     }
   },
-  "generated_at": "2026-12-16T04:33:59Z",
+  "generated_at": "2026-12-16T19:39:01Z",
   "shipped": {
-    "captain-hook@v12.122.18": {
-      "summary": "the prompt_origin module loads in Claude Code"
+    "captain-hook@v12.122.19": {
+      "summary": "testing Input gains session_crons, threaded into Stop events"
     },
-    "cc-notes@v0.82.25": {
-      "summary": "keeps deferred notices off automated prompts"
+    "cc-notes@v0.82.26": {
+      "summary": "requires a recurring wake on Stop while session commitments remain open"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
