@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-15T07:01:57Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T04:33:59Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,14 +28,15 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-15` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes the launch record feature
 - `2026-12-15` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-14` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-14` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — passes captureBeyondViewport only when the clip exceeds the viewport
-- `2026-12-14` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-13` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — orders idle spares before the PoolClaim cancel tests
+- `2026-12-15` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — removes the launch record feature
+- `2026-12-15` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — caps the line budget at the measured 14,449 lines
+- `2026-12-15` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-15` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-14` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.15
+- `2026-12-14` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — trims the boat spare-TTL change to minimal plumbing and fixture tests
 
-**59,995 contributions in the last year**
+**60,409 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -45,7 +46,7 @@
 <!-- gh-profile:start:featured -->
 - **[gpt-do](https://github.com/yasyf/gpt-do)** ⭐ 211 — GPT-powered bash commands. `Python`
 - **[summ](https://github.com/yasyf/summ)** ⭐ 152 — GPT-based Conversation Summarizer `Python`
-- **[compress-gpt](https://github.com/yasyf/compress-gpt)** ⭐ 216 — Self-extracting GPT prompts for ~70% token savings `Python`
+- **[compress-gpt](https://github.com/yasyf/compress-gpt)** ⭐ 215 — Self-extracting GPT prompts for ~70% token savings `Python`
 - **[anthropic-computer-use-modal](https://github.com/yasyf/anthropic-computer-use-modal)** ⭐ 50 — Anthropic Computer Use with Modal Sandboxes `Python`
 - **[shamer](https://github.com/yasyf/shamer)** ⭐ 37 — Code Coverage Gamified `Python`
 <!-- gh-profile:end:featured -->

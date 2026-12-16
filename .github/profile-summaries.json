@@ -5,15 +5,19 @@
       "summary": "removes the launch record feature"
     },
     "PushEvent:yasyf/cc-remote": {
-      "as_of": "026f504dc37e",
-      "summary": "orders idle spares before the PoolClaim cancel tests"
+      "as_of": "79052ae2f6e0",
+      "summary": "trims the boat spare-TTL change to minimal plumbing and fixture tests"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "dec40c0c2d11",
-      "summary": "passes captureBeyondViewport only when the clip exceeds the viewport"
+      "as_of": "1bcc076558d1",
+      "summary": "caps the line budget at the measured 14,449 lines"
+    },
+    "PushEvent:yasyf/homebrew-tap": {
+      "as_of": "65ed4ae5ea5c",
+      "summary": "bumps the cc-remote formula to v0.28.15"
     }
   },
-  "generated_at": "2026-12-15T07:01:57Z",
+  "generated_at": "2026-12-16T04:33:59Z",
   "shipped": {
     "captain-hook@v12.122.18": {
       "summary": "the prompt_origin module loads in Claude Code"
