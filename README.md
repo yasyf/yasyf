@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T19:39:02Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T21:19:14Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,17 +28,17 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
+- `2026-12-16` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a demo video on every PR and a live cc-ui page per project
 - `2026-12-16` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps gate scans flat across held runs
-- `2026-12-16` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — closes the authoring and rendering gaps found while using 0.5, shipping 0.6.0
 - `2026-12-16` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — opens a bare cc-ui page file with `cc-present show <file.json>`
+- `2026-12-16` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — closes the authoring and rendering gaps found while using 0.5, shipping 0.6.0
+- `2026-12-16` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 - `2026-12-16` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-16` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — reuses hosts.reachable instead of a duplicate walk
 - `2026-12-16` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — points agents at the demo skill for PR videos and project demo pages
-- `2026-12-16` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a demo video on every PR and a live cc-ui page per project
 - `2026-12-16` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-16` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — checks Stop permission_mode directly and passes through when cron is unavailable
 
-**60,814 contributions in the last year**
+**60,854 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
