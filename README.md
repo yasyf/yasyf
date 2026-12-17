@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-16T21:19:14Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-17T16:03:40Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -19,7 +19,7 @@
 - Running the whole cc-* fleet on shared substrate: [daemonkit](https://github.com/yasyf/daemonkit) for daemon lifecycle — one macOS-only Serve/Client/Control surface, one schema generating the frame codec for both Go and Swift behind a drift gate, and no byte reaching a peer whose code identity hasn't been judged. captain-hook, cc-pool, cc-notes, cc-interact, fusekit, cookiesync, synckit, cc-orchestrate, cc-present, cc-review, cc-runtime, and cc-squash have all moved onto it, each stating a deadline budget at every choke point; v0.22 took the socket path out of a spawned child's argv entirely — the child inherits its session on fd 3 — and v0.23 has since moved every daemon's private state under `~/.daemonkit/a/<label>`, with HelperPaths no longer deriving the socket at all. With v0.23 in, the fleet has deleted what it made obsolete: daemonkit retired `RemoveUnmarked` and its `ErrMarked` sentinel, the deprecated launchd `SessionType` API, the legacy bbolt sweep, the pre-rename metadata migration, and the markerless-plist fallback, and synckit dropped its pre-v0.21 LaunchAgent sweep — while every agent plist now renders a Homebrew-first PATH. v0.24 has since let a `version.file` read the host's version without a spawn and taught gc to prune the tool store, with [binrun](https://github.com/yasyf/binrun) repinned onto it the same day — and v0.25 has put a clock on an idle session, so a peer that neither sends another frame nor closes its socket gives its lane slot back instead of holding it until the daemon restarts, with a full lane now carrying its own error: a consumer can tell transient saturation from a daemon that was never installed, where captain-hook had been reporting the first as the second and sending operators to reinstall a healthy host — and v0.26 through v0.28 have taught a signed app to name a formula as its upgrade hint and to require a minimum version, and a python-tool install to refresh uv's index, with [binrun](https://github.com/yasyf/binrun) repinned onto each one the day it landed — and v0.28.1 and v0.29.0 have since gone after the lifecycle's own edges: a demanded session gets proved inside the children tail's own deadline, a kill keeps one settlement grace instead of compounding them, and an abort that restored the incumbent now says so rather than reporting a bare failure — and v0.30 through v0.31.1 have moved the install itself: attesting once before quiesce, compiling Python bytecode at install, exec'ing a signed app's entrypoint straight from the artifact cache, and restaging a candidate slot the request isn't landing, so an aborted install stops wedging the next upgrade — with [binrun](https://github.com/yasyf/binrun) repinned onto v0.31.0 for `copy_exec`
 - Cutting that substrate through to releases: [cc-review](https://github.com/yasyf/cc-review) has cut 0.36.0 — daemonkit v0.23.0 underneath, cc-interact v0.33.0's subprocess-free Root above it, and a daemon that chains turn starts when no review is open — while [cc-runtime](https://github.com/yasyf/cc-runtime) cut 0.18.0 onto the same surface, cc-orchestrate runs its pty hosts as Serve products under one Daemon, and [binrun](https://github.com/yasyf/binrun) gates every release on a tag resolving to one exact commit on main
 - Teaching [cc-context](https://github.com/yasyf/cc-context) to ship the way I actually branch: `ccx vcs stack` drives a Graphite stack that spans one working copy per branch — restacking one spread across working copies instead of refusing it, pinning every child to its own copy and `gt track` to its branch, and running a repo's hooks only where CI never will. Those paths have since moved off the gt CLI: the stack is read from Graphite's own database, the downstack submits over Graphite's API, and a refusal carries what Graphite actually said — with `ccx vcs status` reading the merge queue through gt to reconstruct the snapshot no GitHub field carries, catching a branch reparented out from under its PR, submitting one whose work is already committed instead of refusing it, and no longer telling a `--no-commit` ship to re-run the command that just failed. Restack has since moved onto `git replay`, so a branch another worktree holds can no longer stop the stack, a merged decline from gt gets read rather than dropped, and the submit anchors on the remote trunk so it drops the branches Graphite already holds. v0.57.0 has since taught the submit to open one pull request per Graphite call, the way gt does, to ship a path-scoped change whose paths are already committed, and to report a failed `--amend` rather than pushing the un-amended commit — and v0.58.0 has taken the last of gt out of the ship itself, committing and restacking the graphite lane without it, resolving a non-stub git, and overlapping what the ship used to do serially — and v0.58.1 and v0.58.2 have taught `ccx vcs` to read a queue landing from the trunk rather than the closing account
-- Taking the toolbelt beyond Claude Code: [captain-hook](https://github.com/yasyf/captain-hook) gained a Cursor IDE and Cloud Agent harness adapter, and [cc-notes](https://github.com/yasyf/cc-notes), [cc-slack](https://github.com/yasyf/cc-slack), [cc-context](https://github.com/yasyf/cc-context), and [cc-present](https://github.com/yasyf/cc-present) each picked up a native Cursor backend with dual-plugin packaging — cc-present down to a native Cursor MCP App, Canvas routing, and a Cloud steer sink — while [cc-remote](https://github.com/yasyf/cc-remote) added a boat provider for boat.dev sandboxes and made it the default
+- Taking the toolbelt beyond Claude Code: [captain-hook](https://github.com/yasyf/captain-hook) gained a Cursor IDE and Cloud Agent harness adapter, and [cc-notes](https://github.com/yasyf/cc-notes), [cc-slack](https://github.com/yasyf/cc-slack), [cc-context](https://github.com/yasyf/cc-context), and [cc-present](https://github.com/yasyf/cc-present) each picked up a native Cursor backend with dual-plugin packaging — cc-present down to a native Cursor MCP App, Canvas routing, and a Cloud steer sink — while [cc-remote](https://github.com/yasyf/cc-remote) added a boat provider for boat.dev sandboxes and made it the default. Both captain-hook's worker and ccx's tools now speak Agent Core Protocol v1, so Claude Code, Codex, Cursor, and pi all reach them the same way
 - Running [cc-sentiment](https://github.com/yasyf/cc-sentiment), an open experiment in whether developer sentiment with Claude Code tracks the model, the tooling, or just the time of day
 - Self-hosting [yclaw](https://github.com/yasyf/yclaw), an always-on, reproducible Apple Silicon home server for the Nous hermes-agent — gVisor-sandboxed and tailnet-only, so the agent never touches your credentials
 - Engineer & CEO at [Aneta](https://aneta.company)
@@ -28,17 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-16` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — a demo video on every PR and a live cc-ui page per project
-- `2026-12-16` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps gate scans flat across held runs
-- `2026-12-16` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — opens a bare cc-ui page file with `cc-present show <file.json>`
-- `2026-12-16` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — closes the authoring and rendering gaps found while using 0.5, shipping 0.6.0
-- `2026-12-16` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-16` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-16` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — reuses hosts.reachable instead of a duplicate walk
-- `2026-12-16` Pushed to [yasyf/cc-present](https://github.com/yasyf/cc-present) — points agents at the demo skill for PR videos and project demo pages
-- `2026-12-16` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-17` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — keeps phone map labels readable and expanded map selection consistent
+- `2026-12-17` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — drops focus when a supporting link changes destination
+- `2026-12-17` Triaged issues in [yasyf/cc-context](https://github.com/yasyf/cc-context) — separating repository-specific lookup refusals from app-wide errors
+- `2026-12-17` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-17` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — shares backoff across installation discovery requests
+- `2026-12-17` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — a tap on a cc-slack card counts as the owner's word for the kill guard
+- `2026-12-17` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-17` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — filters rendered diagram markup before it is shown
+- `2026-12-17` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-17` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — keeps narrow phone self-loop story captions from cropping past routes
+- `2026-12-17` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — updates the cc-notes, captain-hook, cc-inbox, ccx, and authkit formulas
+- `2026-12-17` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
 
-**60,854 contributions in the last year**
+**61,789 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -123,11 +126,11 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-16` [cc-notes v0.82.26](https://github.com/yasyf/cc-notes/releases/tag/v0.82.26) — requires a recurring wake on Stop while session commitments remain open
-- `2026-12-16` [captain-hook v12.122.19](https://github.com/yasyf/captain-hook/releases/tag/v12.122.19) — testing Input gains session_crons, threaded into Stop events
-- `2026-12-14` [cc-remote v0.28.15](https://github.com/yasyf/cc-remote/releases/tag/v0.28.15) — disables auto-stop on idle pool spares until a warm claim
+- `2026-12-17` [captain-hook v12.122.26](https://github.com/yasyf/captain-hook/releases/tag/v12.122.26) — a tap on a cc-slack card counts as the owner's word for the kill guard
+- `2026-12-17` [cc-notes v0.82.29](https://github.com/yasyf/cc-notes/releases/tag/v0.82.29) — daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent
+- `2026-12-17` [cc-context v0.96.68](https://github.com/yasyf/cc-context/releases/tag/v0.96.68) — serves ccx tools to pi over Agent Core Protocol v1 with `ccx serve`
+- `2026-12-17` [cc-remote v0.28.17](https://github.com/yasyf/cc-remote/releases/tag/v0.28.17) — stops repeated cleanup after refused Boat starts
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
-- `2026-12-08` [cc-review v0.47.2](https://github.com/yasyf/cc-review/releases/tag/v0.47.2) — a bg session on a versioned Claude Code binary is its own window
 - `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
