@@ -1,45 +1,34 @@
 {
   "activity": {
-    "IssuesEvent:yasyf/cc-context": {
-      "as_of": "2026-12-17",
-      "summary": "separating repository-specific lookup refusals from app-wide errors"
-    },
-    "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-17",
-      "summary": "a tap on a cc-slack card counts as the owner's word for the kill guard"
-    },
-    "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-17",
-      "summary": "shares backoff across installation discovery requests"
-    },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-17",
-      "summary": "keeps phone map labels readable and expanded map selection consistent"
+      "as_of": "2026-12-18",
+      "summary": "tests route intersections near shared vertices and blocked paths"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-17",
-      "summary": "drops focus when a supporting link changes destination"
+      "as_of": "2026-12-18",
+      "summary": "checks decision details after a network refresh fails"
+    },
+    "PushEvent:yasyf/cc-context": {
+      "as_of": "54472190a728",
+      "summary": "locate checks the exact candidate first and drops the config.worktree read"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "ed17b14a7910",
-      "summary": "keeps narrow phone self-loop story captions from cropping past routes"
+      "as_of": "a90a6494873a",
+      "summary": "integrates step label attachment and preserves phone step order"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "c765dc879554",
-      "summary": "filters rendered diagram markup before it is shown"
+      "as_of": "c3459d0e41b5",
+      "summary": "shows a decision's sourced lead once and removes only exact sourced repeats"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "e66e7f33a689",
-      "summary": "updates the cc-notes, captain-hook, cc-inbox, ccx, and authkit formulas"
+      "as_of": "226419faba6d",
+      "summary": "updates the captain-hook formula to v12.122.26"
     }
   },
-  "generated_at": "2026-12-17T16:03:40Z",
+  "generated_at": "2026-12-18T15:57:09Z",
   "shipped": {
     "captain-hook@v12.122.26": {
       "summary": "a tap on a cc-slack card counts as the owner's word for the kill guard"
-    },
-    "cc-context@v0.96.68": {
-      "summary": "serves ccx tools to pi over Agent Core Protocol v1 with `ccx serve`"
     },
     "cc-notes@v0.82.29": {
       "summary": "daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent"
@@ -52,6 +41,9 @@
     },
     "cc-skills@v1.16.12": {
       "summary": "codex wrappers and top-level sessions can wait on a codex run"
+    },
+    "cc-ui@v0.6.6": {
+      "summary": "keeps phone map labels and captions in the column and badges clear of glyphs"
     },
     "slop-cop@v0.1.78": {
       "summary": "CI releases only on shipped paths and drops per-push macOS tests"
