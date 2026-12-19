@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-19T05:37:13Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-19T12:39:23Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -31,15 +31,11 @@
 - `2026-12-19` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — tests route intersections near shared vertices and blocked paths
 - `2026-12-19` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
 - `2026-12-18` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — integrates step label attachment and preserves phone step order
-- `2026-12-18` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — shows a decision's sourced lead once and removes only exact sourced repeats
 - `2026-12-18` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-18` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — shows a decision's sourced lead once and removes only exact sourced repeats
 - `2026-12-17` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-17` Was active in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-17` Created something new in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
-- `2026-12-17` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
-- `2026-12-17` Was active in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
 
-**62,242 contributions in the last year**
+**62,272 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
