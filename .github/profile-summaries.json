@@ -1,34 +1,26 @@
 {
   "activity": {
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-18",
-      "summary": "tests route intersections near shared vertices and blocked paths"
+      "as_of": "2026-12-19",
+      "summary": "checks when late defects change a print shop's recycling choice"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-18",
-      "summary": "checks decision details after a network refresh fails"
-    },
-    "PushEvent:yasyf/cc-context": {
-      "as_of": "54472190a728",
-      "summary": "locate checks the exact candidate first and drops the config.worktree read"
+      "as_of": "2026-12-19",
+      "summary": "closes the shared test browser cleanly at session end"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "a90a6494873a",
-      "summary": "integrates step label attachment and preserves phone step order"
+      "as_of": "4d15508130b9",
+      "summary": "draws regional fallback routes and fits the museum exhibit table on phones"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "c3459d0e41b5",
-      "summary": "shows a decision's sourced lead once and removes only exact sourced repeats"
-    },
-    "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "226419faba6d",
-      "summary": "updates the captain-hook formula to v12.122.26"
+      "as_of": "1d6443ea8f88",
+      "summary": "tests superseded evidence refresh across overlapping snapshots"
     }
   },
-  "generated_at": "2026-12-18T15:57:09Z",
+  "generated_at": "2026-12-19T15:09:40Z",
   "shipped": {
-    "captain-hook@v12.122.26": {
-      "summary": "a tap on a cc-slack card counts as the owner's word for the kill guard"
+    "captain-hook@v12.122.27": {
+      "summary": "warns on every turn that narrates a decision in narrate_then_wait"
     },
     "cc-notes@v0.82.29": {
       "summary": "daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent"
