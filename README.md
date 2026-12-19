@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-18T15:57:09Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-19T05:37:13Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,18 +28,18 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-18` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — checks decision details after a network refresh fails
-- `2026-12-18` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — tests route intersections near shared vertices and blocked paths
-- `2026-12-18` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-19` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — tests route intersections near shared vertices and blocked paths
+- `2026-12-19` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-18` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — integrates step label attachment and preserves phone step order
 - `2026-12-18` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — shows a decision's sourced lead once and removes only exact sourced repeats
-- `2026-12-17` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-18` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-17` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-17` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — integrates step label attachment and preserves phone step order
 - `2026-12-17` Was active in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-17` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — updates the captain-hook formula to v12.122.26
-- `2026-12-17` Pushed to [yasyf/cc-context](https://github.com/yasyf/cc-context) — locate checks the exact candidate first and drops the config.worktree read
+- `2026-12-17` Created something new in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-17` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-17` Was active in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
 
-**62,149 contributions in the last year**
+**62,242 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -124,8 +124,8 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-19` [captain-hook v12.122.27](https://github.com/yasyf/captain-hook/releases/tag/v12.122.27)
 - `2026-12-18` [cc-ui v0.6.6](https://github.com/yasyf/cc-ui/releases/tag/v0.6.6) — keeps phone map labels and captions in the column and badges clear of glyphs
-- `2026-12-17` [captain-hook v12.122.26](https://github.com/yasyf/captain-hook/releases/tag/v12.122.26) — a tap on a cc-slack card counts as the owner's word for the kill guard
 - `2026-12-17` [cc-notes v0.82.29](https://github.com/yasyf/cc-notes/releases/tag/v0.82.29) — daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent
 - `2026-12-17` [cc-remote v0.28.17](https://github.com/yasyf/cc-remote/releases/tag/v0.28.17) — stops repeated cleanup after refused Boat starts
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
