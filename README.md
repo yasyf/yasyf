@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-19T15:09:40Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-20T15:27:06Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,14 +28,15 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-19` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — closes the shared test browser cleanly at session end
-- `2026-12-19` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — checks when late defects change a print shop's recycling choice
-- `2026-12-19` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — draws regional fallback routes and fits the museum exhibit table on phones
-- `2026-12-18` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — tests superseded evidence refresh across overlapping snapshots
-- `2026-12-18` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-17` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-20` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — runs 14 applet test files in parallel with the main suite
+- `2026-12-20` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — checks that outdated evidence warnings appear on screen on phones
+- `2026-12-19` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — adds applet graders for market stalls, shuttle deadlines and reader overlap
+- `2026-12-19` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-19` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — splits macOS CI tests into three shards
+- `2026-12-19` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the captain-hook formula to v12.122.27
+- `2026-12-19` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — warns on every turn that narrates a decision in narrate_then_wait
 
-**62,288 contributions in the last year**
+**62,358 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>

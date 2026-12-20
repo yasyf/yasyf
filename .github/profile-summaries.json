@@ -1,23 +1,31 @@
 {
   "activity": {
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-19",
-      "summary": "checks when late defects change a print shop's recycling choice"
+      "as_of": "2026-12-20",
+      "summary": "runs 14 applet test files in parallel with the main suite"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-19",
-      "summary": "closes the shared test browser cleanly at session end"
+      "as_of": "2026-12-20",
+      "summary": "checks that outdated evidence warnings appear on screen on phones"
+    },
+    "PushEvent:yasyf/captain-hook": {
+      "as_of": "60f204a69c7f",
+      "summary": "warns on every turn that narrates a decision in narrate_then_wait"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "4d15508130b9",
-      "summary": "draws regional fallback routes and fits the museum exhibit table on phones"
+      "as_of": "14602bbcd93c",
+      "summary": "adds applet graders for market stalls, shuttle deadlines and reader overlap"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "1d6443ea8f88",
-      "summary": "tests superseded evidence refresh across overlapping snapshots"
+      "as_of": "f20305925a6d",
+      "summary": "splits macOS CI tests into three shards"
+    },
+    "PushEvent:yasyf/homebrew-tap": {
+      "as_of": "cbe5caca4a24",
+      "summary": "bumps the captain-hook formula to v12.122.27"
     }
   },
-  "generated_at": "2026-12-19T15:09:40Z",
+  "generated_at": "2026-12-20T15:27:06Z",
   "shipped": {
     "captain-hook@v12.122.27": {
       "summary": "warns on every turn that narrates a decision in narrate_then_wait"
