@@ -1,34 +1,38 @@
 {
   "activity": {
+    "PullRequestEvent:Forge-AI/litestream": {
+      "as_of": "2026-12-21",
+      "summary": "snapshots a WAL that restarted or shrank since the last sync"
+    },
+    "PullRequestEvent:yasyf/cc-present": {
+      "as_of": "2026-12-21",
+      "summary": "makes ui.page readable in dark mode"
+    },
+    "PullRequestEvent:yasyf/cc-skills": {
+      "as_of": "2026-12-21",
+      "summary": "puts a question asked beside a running open-pr watch on the board"
+    },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-20",
-      "summary": "runs 14 applet test files in parallel with the main suite"
+      "as_of": "2026-12-21",
+      "summary": "checks that one activation reveals a visible result"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-20",
-      "summary": "checks that outdated evidence warnings appear on screen on phones"
+      "as_of": "2026-12-21",
+      "summary": "avoids repeated scans when revising a large drive"
+    },
+    "PushEvent:Forge-AI/litestream": {
+      "as_of": "c7f4bdbcb671",
+      "summary": "lists level 0 and the snapshots on open, not levels 1 to 8"
     },
     "PushEvent:yasyf/captain-hook": {
-      "as_of": "60f204a69c7f",
-      "summary": "warns on every turn that narrates a decision in narrate_then_wait"
-    },
-    "PushEvent:yasyf/cc-ui": {
-      "as_of": "14602bbcd93c",
-      "summary": "adds applet graders for market stalls, shuttle deadlines and reader overlap"
-    },
-    "PushEvent:yasyf/cc-unichat": {
-      "as_of": "f20305925a6d",
-      "summary": "splits macOS CI tests into three shards"
-    },
-    "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "cbe5caca4a24",
-      "summary": "bumps the captain-hook formula to v12.122.27"
+      "as_of": "8cf23fc7e89f",
+      "summary": "skips the stalled-step warning while a launch is open"
     }
   },
-  "generated_at": "2026-12-20T15:27:06Z",
+  "generated_at": "2026-12-21T19:25:59Z",
   "shipped": {
-    "captain-hook@v12.122.27": {
-      "summary": "warns on every turn that narrates a decision in narrate_then_wait"
+    "captain-hook@v12.122.29": {
+      "summary": "skips the stalled-step warning while a launch is open and names the board first"
     },
     "cc-notes@v0.82.29": {
       "summary": "daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent"
@@ -39,11 +43,8 @@
     "cc-remote@v0.28.17": {
       "summary": "stops repeated cleanup after refused Boat starts"
     },
-    "cc-skills@v1.16.12": {
-      "summary": "codex wrappers and top-level sessions can wait on a codex run"
-    },
-    "cc-ui@v0.6.6": {
-      "summary": "keeps phone map labels and captions in the column and badges clear of glyphs"
+    "cc-skills@v1.16.13": {
+      "summary": "adds a Cursor plugin marketplace and lets orca launch local Cursor agents"
     },
     "slop-cop@v0.1.78": {
       "summary": "CI releases only on shipped paths and drops per-push macOS tests"
