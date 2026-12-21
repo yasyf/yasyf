@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-20T15:27:06Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-21T06:04:15Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,15 +28,17 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-20` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — runs 14 applet test files in parallel with the main suite
-- `2026-12-20` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — checks that outdated evidence warnings appear on screen on phones
-- `2026-12-19` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — adds applet graders for market stalls, shuttle deadlines and reader overlap
+- `2026-12-21` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — checks that outdated evidence warnings appear on screen on phones
+- `2026-12-21` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — runs 14 applet test files in parallel with the main suite
+- `2026-12-21` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-20` Discussed issues in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
+- `2026-12-20` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
+- `2026-12-20` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — adds applet graders for market stalls, shuttle deadlines and reader overlap
 - `2026-12-19` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-19` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — splits macOS CI tests into three shards
-- `2026-12-19` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the captain-hook formula to v12.122.27
-- `2026-12-19` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — warns on every turn that narrates a decision in narrate_then_wait
+- `2026-12-19` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 
-**62,358 contributions in the last year**
+**62,429 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -121,12 +123,11 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-20` [cc-skills v1.16.13](https://github.com/yasyf/cc-skills/releases/tag/v1.16.13)
 - `2026-12-19` [captain-hook v12.122.27](https://github.com/yasyf/captain-hook/releases/tag/v12.122.27) — warns on every turn that narrates a decision in narrate_then_wait
-- `2026-12-18` [cc-ui v0.6.6](https://github.com/yasyf/cc-ui/releases/tag/v0.6.6) — keeps phone map labels and captions in the column and badges clear of glyphs
 - `2026-12-17` [cc-notes v0.82.29](https://github.com/yasyf/cc-notes/releases/tag/v0.82.29) — daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent
 - `2026-12-17` [cc-remote v0.28.17](https://github.com/yasyf/cc-remote/releases/tag/v0.28.17) — stops repeated cleanup after refused Boat starts
 - `2026-12-10` [slop-cop v0.1.78](https://github.com/yasyf/slop-cop/releases/tag/v0.1.78) — CI releases only on shipped paths and drops per-push macOS tests
-- `2026-11-21` [cc-skills v1.16.12](https://github.com/yasyf/cc-skills/releases/tag/v1.16.12) — codex wrappers and top-level sessions can wait on a codex run
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
 
