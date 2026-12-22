@@ -1,35 +1,43 @@
 {
   "activity": {
     "PullRequestEvent:Forge-AI/litestream": {
-      "as_of": "2026-12-21",
-      "summary": "snapshots a WAL that restarted or shrank since the last sync"
+      "as_of": "2026-12-22",
+      "summary": "lets /sync open a database that is not registered"
+    },
+    "PullRequestEvent:yasyf/cc-context": {
+      "as_of": "2026-12-22",
+      "summary": "keeps the serve LaunchAgent on the stable ccx path and survives bootout"
+    },
+    "PullRequestEvent:yasyf/cc-interact": {
+      "as_of": "2026-12-22",
+      "summary": "serves Agent Core Protocol v1 tools from daemon.Server"
+    },
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-22",
+      "summary": "keeps the serve LaunchAgent following brew upgrades"
     },
     "PullRequestEvent:yasyf/cc-present": {
-      "as_of": "2026-12-21",
-      "summary": "makes ui.page readable in dark mode"
+      "as_of": "2026-12-22",
+      "summary": "serves present_* tools over the Agent Core tool socket"
     },
-    "PullRequestEvent:yasyf/cc-skills": {
-      "as_of": "2026-12-21",
-      "summary": "puts a question asked beside a running open-pr watch on the board"
+    "PullRequestEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-22",
+      "summary": "serves Agent Core v1 tools and delivers channel events to pi sessions"
     },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-21",
-      "summary": "checks that one activation reveals a visible result"
+      "as_of": "2026-12-22",
+      "summary": "documents the supported page chart inputs"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-21",
-      "summary": "avoids repeated scans when revising a large drive"
+      "as_of": "2026-12-22",
+      "summary": "waits for background work to finish"
     },
-    "PushEvent:Forge-AI/litestream": {
-      "as_of": "c7f4bdbcb671",
-      "summary": "lists level 0 and the snapshots on open, not levels 1 to 8"
-    },
-    "PushEvent:yasyf/captain-hook": {
-      "as_of": "8cf23fc7e89f",
-      "summary": "skips the stalled-step warning while a launch is open"
+    "PushEvent:yasyf/cc-slack": {
+      "as_of": "acdda6a68683",
+      "summary": "delivers channel events to pi sessions over Agent Core v1"
     }
   },
-  "generated_at": "2026-12-21T19:25:59Z",
+  "generated_at": "2026-12-22T17:11:09Z",
   "shipped": {
     "captain-hook@v12.122.29": {
       "summary": "skips the stalled-step warning while a launch is open and names the board first"
