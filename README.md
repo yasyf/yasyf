@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-23T14:12:32Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-23T16:52:10Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,20 +28,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-23` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — waits for background work to finish
-- `2026-12-23` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-23` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — clarifies how to judge results for readers
+- `2026-12-23` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — to recognize temporary directories created in the same session
 - `2026-12-22` Worked on a pull request in [Forge-AI/litestream](https://github.com/Forge-AI/litestream) — lets /sync open a database that is not registered
 - `2026-12-22` Created something new in [Forge-AI/litestream](https://github.com/Forge-AI/litestream)
 - `2026-12-22` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-22` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-22` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-22` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap)
+- `2026-12-22` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — waits for background work to finish
+- `2026-12-22` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the ccx formula to v0.96.72
 - `2026-12-22` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — keeps the serve LaunchAgent following brew upgrades
 - `2026-12-22` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — keeps the serve LaunchAgent on the stable ccx path and survives bootout
 - `2026-12-22` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
 - `2026-12-22` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — documents the supported page chart inputs
 
-**62,790 contributions in the last year**
+**62,795 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -126,7 +126,7 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-22` [cc-notes v0.82.30](https://github.com/yasyf/cc-notes/releases/tag/v0.82.30)
+- `2026-12-22` [cc-notes v0.82.30](https://github.com/yasyf/cc-notes/releases/tag/v0.82.30) — serve LaunchAgent follows brew upgrades
 - `2026-12-21` [captain-hook v12.122.29](https://github.com/yasyf/captain-hook/releases/tag/v12.122.29) — skips the stalled-step warning while a launch is open and names the board first
 - `2026-12-20` [cc-skills v1.16.13](https://github.com/yasyf/cc-skills/releases/tag/v1.16.13) — adds a Cursor plugin marketplace and lets orca launch local Cursor agents
 - `2026-12-17` [cc-remote v0.28.17](https://github.com/yasyf/cc-remote/releases/tag/v0.28.17) — stops repeated cleanup after refused Boat starts

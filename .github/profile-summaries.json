@@ -4,46 +4,42 @@
       "as_of": "2026-12-22",
       "summary": "lets /sync open a database that is not registered"
     },
+    "PullRequestEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-23",
+      "summary": "to recognize temporary directories created in the same session"
+    },
     "PullRequestEvent:yasyf/cc-context": {
       "as_of": "2026-12-22",
       "summary": "keeps the serve LaunchAgent on the stable ccx path and survives bootout"
     },
-    "PullRequestEvent:yasyf/cc-interact": {
-      "as_of": "2026-12-22",
-      "summary": "serves Agent Core Protocol v1 tools from daemon.Server"
-    },
     "PullRequestEvent:yasyf/cc-notes": {
       "as_of": "2026-12-22",
       "summary": "keeps the serve LaunchAgent following brew upgrades"
-    },
-    "PullRequestEvent:yasyf/cc-present": {
-      "as_of": "2026-12-22",
-      "summary": "serves present_* tools over the Agent Core tool socket"
-    },
-    "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-22",
-      "summary": "serves Agent Core v1 tools and delivers channel events to pi sessions"
     },
     "PullRequestEvent:yasyf/cc-ui": {
       "as_of": "2026-12-22",
       "summary": "documents the supported page chart inputs"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
+      "summary": "clarifies how to judge results for readers"
+    },
+    "PushEvent:yasyf/cc-unichat": {
+      "as_of": "c1a9676488b2",
       "summary": "waits for background work to finish"
     },
-    "PushEvent:yasyf/cc-slack": {
-      "as_of": "acdda6a68683",
-      "summary": "delivers channel events to pi sessions over Agent Core v1"
+    "PushEvent:yasyf/homebrew-tap": {
+      "as_of": "4b93e7e7f969",
+      "summary": "bumps the ccx formula to v0.96.72"
     }
   },
-  "generated_at": "2026-12-22T17:11:09Z",
+  "generated_at": "2026-12-23T16:52:10Z",
   "shipped": {
     "captain-hook@v12.122.29": {
       "summary": "skips the stalled-step warning while a launch is open and names the board first"
     },
-    "cc-notes@v0.82.29": {
-      "summary": "daemonkit v0.39.1, so reinstall waits for launchd to drop the old agent"
+    "cc-notes@v0.82.30": {
+      "summary": "serve LaunchAgent follows brew upgrades"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
