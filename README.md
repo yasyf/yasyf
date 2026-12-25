@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-24T19:07:03Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-25T16:48:48Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,16 +28,11 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-24` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — shows the winning workshop format after one tap
-- `2026-12-24` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — clarifies how to judge results for readers
-- `2026-12-24` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — keeps focus visible and reveals fitting tiles on practice demo jumps
-- `2026-12-24` Discussed issues in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-24` Triaged issues in [yasyf/spawnllm](https://github.com/yasyf/spawnllm) — flags that Codex MCP discovery skips servers declared in a root inline table
-- `2026-12-24` Discussed issues in [yasyf/slop-cop](https://github.com/yasyf/slop-cop)
-- `2026-12-24` Worked on a pull request in [yasyf/slop-cop](https://github.com/yasyf/slop-cop)
-- `2026-12-23` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — distinguishes unknown trash lookup errors and denies with neutral guidance
+- `2026-12-25` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — applies the handoff demo's focus outline to all its buttons
+- `2026-12-25` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — measures first numeric edit visibility in the archive applet's grader test
+- `2026-12-24` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 
-**62,932 contributions in the last year**
+**63,106 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -122,7 +117,7 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-24` [slop-cop v0.1.79](https://github.com/yasyf/slop-cop/releases/tag/v0.1.79)
+- `2026-12-24` [slop-cop v0.1.79](https://github.com/yasyf/slop-cop/releases/tag/v0.1.79) — updates the Go toolchain and networking dependencies
 - `2026-12-22` [cc-notes v0.82.30](https://github.com/yasyf/cc-notes/releases/tag/v0.82.30) — serve LaunchAgent follows brew upgrades
 - `2026-12-21` [cc-ui v0.6.8](https://github.com/yasyf/cc-ui/releases/tag/v0.6.8) — themes every block with --cc-* tokens so dark hosts stay readable
 - `2026-12-21` [captain-hook v12.122.29](https://github.com/yasyf/captain-hook/releases/tag/v12.122.29) — skips the stalled-step warning while a launch is open and names the board first

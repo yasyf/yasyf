@@ -9,8 +9,8 @@
       "summary": "to recognize temporary directories created in the same session"
     },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-24",
-      "summary": "shows the winning workshop format after one tap"
+      "as_of": "2026-12-25",
+      "summary": "applies the handoff demo's focus outline to all its buttons"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
       "as_of": "2026-12-23",
@@ -21,15 +21,15 @@
       "summary": "distinguishes unknown trash lookup errors and denies with neutral guidance"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "e4be99736091",
-      "summary": "keeps focus visible and reveals fitting tiles on practice demo jumps"
+      "as_of": "72aa8ad665ac",
+      "summary": "measures first numeric edit visibility in the archive applet's grader test"
     },
     "PushEvent:yasyf/cc-unichat": {
       "as_of": "8b1c0f08a6a3",
       "summary": "refines comparison, visual inspection, and briefing guidance"
     }
   },
-  "generated_at": "2026-12-24T16:50:26Z",
+  "generated_at": "2026-12-25T16:48:48Z",
   "shipped": {
     "captain-hook@v12.122.29": {
       "summary": "skips the stalled-step warning while a launch is open and names the board first"
@@ -48,6 +48,9 @@
     },
     "cc-ui@v0.6.8": {
       "summary": "themes every block with --cc-* tokens so dark hosts stay readable"
+    },
+    "slop-cop@v0.1.79": {
+      "summary": "updates the Go toolchain and networking dependencies"
     }
   },
   "version": 1
