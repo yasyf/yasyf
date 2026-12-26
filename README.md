@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-26T13:36:58Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-26T15:54:06Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -28,12 +28,12 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-26` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — applies the handoff demo's focus outline to all its buttons
-- `2026-12-26` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — measures first numeric edit visibility in the archive applet's grader test
+- `2026-12-26` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — keeps S6 detail and Hide in view after switching branches on a phone
+- `2026-12-26` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — shows V1 AgentSequence tool calls inside the Orchard T-14 history
 - `2026-12-26` Discussed issues in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 - `2026-12-25` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 
-**63,214 contributions in the last year**
+**63,252 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>

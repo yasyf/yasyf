@@ -1,35 +1,15 @@
 {
   "activity": {
-    "IssuesEvent:yasyf/spawnllm": {
-      "as_of": "2026-12-24",
-      "summary": "flags that Codex MCP discovery skips servers declared in a root inline table"
-    },
-    "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-23",
-      "summary": "to recognize temporary directories created in the same session"
-    },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-25",
-      "summary": "applies the handoff demo's focus outline to all its buttons"
-    },
-    "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-23",
-      "summary": "clarifies how to judge results for readers"
-    },
-    "PushEvent:yasyf/captain-hook": {
-      "as_of": "0303e0b0979f",
-      "summary": "distinguishes unknown trash lookup errors and denies with neutral guidance"
+      "as_of": "2026-12-26",
+      "summary": "keeps S6 detail and Hide in view after switching branches on a phone"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "72aa8ad665ac",
-      "summary": "measures first numeric edit visibility in the archive applet's grader test"
-    },
-    "PushEvent:yasyf/cc-unichat": {
-      "as_of": "8b1c0f08a6a3",
-      "summary": "refines comparison, visual inspection, and briefing guidance"
+      "as_of": "9c9b088c09dc",
+      "summary": "shows V1 AgentSequence tool calls inside the Orchard T-14 history"
     }
   },
-  "generated_at": "2026-12-25T16:48:48Z",
+  "generated_at": "2026-12-26T15:54:06Z",
   "shipped": {
     "captain-hook@v12.122.29": {
       "summary": "skips the stalled-step warning while a launch is open and names the board first"
@@ -39,9 +19,6 @@
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
-    },
-    "cc-remote@v0.28.17": {
-      "summary": "stops repeated cleanup after refused Boat starts"
     },
     "cc-skills@v1.16.13": {
       "summary": "adds a Cursor plugin marketplace and lets orca launch local Cursor agents"
