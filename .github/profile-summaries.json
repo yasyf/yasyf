@@ -1,18 +1,48 @@
 {
   "activity": {
+    "PullRequestEvent:yasyf/cc-context": {
+      "as_of": "2026-12-27",
+      "summary": "makes the capt-hook pack fire natively under pi"
+    },
+    "PullRequestEvent:yasyf/cc-inbox": {
+      "as_of": "2026-12-27",
+      "summary": "resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi"
+    },
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-27",
+      "summary": "resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi"
+    },
+    "PullRequestEvent:yasyf/cc-present": {
+      "as_of": "2026-12-27",
+      "summary": "supports the pi harness in the capt-hook pack and session resolution"
+    },
+    "PullRequestEvent:yasyf/cc-slack": {
+      "as_of": "2026-12-27",
+      "summary": "makes the capt-hook pack fire natively under pi"
+    },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-26",
-      "summary": "keeps S6 detail and Hide in view after switching branches on a phone"
+      "as_of": "2026-12-27",
+      "summary": "keeps AgentMetroMap desktop send-back surfaces opaque over connectors"
+    },
+    "PullRequestEvent:yasyf/cc-unichat": {
+      "as_of": "2026-12-27",
+      "summary": "uses native ccu tools in the standing-words hook and drops the duplicate MCP"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "9c9b088c09dc",
-      "summary": "shows V1 AgentSequence tool calls inside the Orchard T-14 history"
+      "as_of": "dc3feb343a24",
+      "summary": "shows a late refusal beside the focused choice on phones"
     }
   },
-  "generated_at": "2026-12-26T15:54:06Z",
+  "generated_at": "2026-12-27T16:35:02Z",
   "shipped": {
     "captain-hook@v12.122.29": {
       "summary": "skips the stalled-step warning while a launch is open and names the board first"
+    },
+    "cc-context@v0.96.72": {
+      "summary": "keeps the serve LaunchAgent on the stable ccx path and survives bootout"
+    },
+    "cc-inbox@v0.63.3": {
+      "summary": "adds peer messaging to people and serves cci tools over Agent Core Protocol v1"
     },
     "cc-notes@v0.82.30": {
       "summary": "serve LaunchAgent follows brew upgrades"
@@ -22,9 +52,6 @@
     },
     "cc-skills@v1.16.13": {
       "summary": "adds a Cursor plugin marketplace and lets orca launch local Cursor agents"
-    },
-    "cc-ui@v0.6.8": {
-      "summary": "themes every block with --cc-* tokens so dark hosts stay readable"
     },
     "slop-cop@v0.1.79": {
       "summary": "updates the Go toolchain and networking dependencies"
