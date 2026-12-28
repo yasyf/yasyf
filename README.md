@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-27T16:35:15Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-28T07:14:16Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,17 +29,19 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-27` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi
-- `2026-12-27` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — uses native ccu tools in the standing-words hook and drops the duplicate MCP
+- `2026-12-28` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — uses native ccu tools in the standing-words hook and drops the duplicate MCP
+- `2026-12-28` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook)
+- `2026-12-27` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — shows a late refusal beside the focused choice on phones
 - `2026-12-27` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — keeps AgentMetroMap desktop send-back surfaces opaque over connectors
-- `2026-12-27` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi
-- `2026-12-27` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — supports the pi harness in the capt-hook pack and session resolution
+- `2026-12-27` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi
 - `2026-12-27` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — makes the capt-hook pack fire natively under pi
 - `2026-12-27` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — makes the capt-hook pack fire natively under pi
-- `2026-12-27` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — shows a late refusal beside the focused choice on phones
+- `2026-12-27` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi
+- `2026-12-27` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — supports the pi harness in the capt-hook pack and session resolution
+- `2026-12-27` Created something new in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox)
 - `2026-12-26` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 
-**63,405 contributions in the last year**
+**63,372 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -124,12 +126,11 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-28` [captain-hook v12.122.33](https://github.com/yasyf/captain-hook/releases/tag/v12.122.33)
+- `2026-12-27` [cc-notes v0.82.31](https://github.com/yasyf/cc-notes/releases/tag/v0.82.31)
 - `2026-12-24` [slop-cop v0.1.79](https://github.com/yasyf/slop-cop/releases/tag/v0.1.79) — updates the Go toolchain and networking dependencies
-- `2026-12-22` [cc-notes v0.82.30](https://github.com/yasyf/cc-notes/releases/tag/v0.82.30) — serve LaunchAgent follows brew upgrades
-- `2026-12-22` [cc-context v0.96.72](https://github.com/yasyf/cc-context/releases/tag/v0.96.72) — keeps the serve LaunchAgent on the stable ccx path and survives bootout
-- `2026-12-21` [captain-hook v12.122.29](https://github.com/yasyf/captain-hook/releases/tag/v12.122.29) — skips the stalled-step warning while a launch is open and names the board first
 - `2026-12-20` [cc-skills v1.16.13](https://github.com/yasyf/cc-skills/releases/tag/v1.16.13) — adds a Cursor plugin marketplace and lets orca launch local Cursor agents
-- `2026-12-17` [cc-inbox v0.63.3](https://github.com/yasyf/cc-inbox/releases/tag/v0.63.3) — adds peer messaging to people and serves cci tools over Agent Core Protocol v1
+- `2026-11-02` [homebrew-tap git-promisor-2.56.0_2](https://github.com/yasyf/homebrew-tap/releases/tag/git-promisor-2.56.0_2) — git-promisor 2.56.0 revision 2
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
 
