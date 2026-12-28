@@ -1,60 +1,79 @@
 {
   "activity": {
+    "PullRequestEvent:yasyf/captain-hook": {
+      "as_of": "2026-12-28",
+      "summary": "refuses gist publishing in worker runs"
+    },
     "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-27",
-      "summary": "makes the capt-hook pack fire natively under pi"
+      "as_of": "2026-12-28",
+      "summary": "adds a pi skills package manifest and scrubs private references"
     },
     "PullRequestEvent:yasyf/cc-inbox": {
-      "as_of": "2026-12-27",
-      "summary": "resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi"
+      "as_of": "2026-12-28",
+      "summary": "front-loads using-cci skill triggers within 250 characters"
     },
-    "PullRequestEvent:yasyf/cc-notes": {
-      "as_of": "2026-12-27",
-      "summary": "resolves PI_SESSION_ID and PI_PROJECT_DIR so the capt-hook pack fires under pi"
+    "PullRequestEvent:yasyf/cc-orchestrate": {
+      "as_of": "2026-12-28",
+      "summary": "front-loads cc-orchestrate skill triggers within 250 characters"
     },
     "PullRequestEvent:yasyf/cc-present": {
-      "as_of": "2026-12-27",
-      "summary": "supports the pi harness in the capt-hook pack and session resolution"
+      "as_of": "2026-12-28",
+      "summary": "front-loads skill triggers within 250 characters"
+    },
+    "PullRequestEvent:yasyf/cc-review": {
+      "as_of": "2026-12-28",
+      "summary": "front-loads the start skill triggers within 250 characters"
+    },
+    "PullRequestEvent:yasyf/cc-skills": {
+      "as_of": "2026-12-28",
+      "summary": "lets the presence index tests accept SQLite 3.55's COVERING INDEX plan text"
     },
     "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-27",
-      "summary": "makes the capt-hook pack fire natively under pi"
+      "as_of": "2026-12-28",
+      "summary": "fits the slack skill description within 250 characters"
+    },
+    "PullRequestEvent:yasyf/cc-transcript": {
+      "as_of": "2026-12-28",
+      "summary": "front-loads cc-transcript-investigate triggers within 250 chars"
     },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-27",
-      "summary": "keeps AgentMetroMap desktop send-back surfaces opaque over connectors"
+      "as_of": "2026-12-28",
+      "summary": "ships v0.6.11 with the front-loaded cc-ui skill triggers"
     },
     "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-27",
-      "summary": "uses native ccu tools in the standing-words hook and drops the duplicate MCP"
+      "as_of": "2026-12-28",
+      "summary": "halves the coordinator prompt and adds the owner-question rule"
     },
-    "PushEvent:yasyf/cc-ui": {
-      "as_of": "dc3feb343a24",
-      "summary": "shows a late refusal beside the focused choice on phones"
+    "PullRequestEvent:yasyf/pi-harness": {
+      "as_of": "2026-12-28",
+      "summary": "persists eval trial logs and adds active/idle time and cache-write share"
     }
   },
-  "generated_at": "2026-12-27T16:35:02Z",
+  "generated_at": "2026-12-28T20:20:59Z",
   "shipped": {
-    "captain-hook@v12.122.29": {
-      "summary": "skips the stalled-step warning while a launch is open and names the board first"
+    "captain-hook@v12.122.42": {
+      "summary": "adds a native pi extension and pi pack isolation"
     },
-    "cc-context@v0.96.72": {
-      "summary": "keeps the serve LaunchAgent on the stable ccx path and survives bootout"
-    },
-    "cc-inbox@v0.63.3": {
-      "summary": "adds peer messaging to people and serves cci tools over Agent Core Protocol v1"
-    },
-    "cc-notes@v0.82.30": {
-      "summary": "serve LaunchAgent follows brew upgrades"
+    "cc-notes@v0.82.41": {
+      "summary": "adds a pi package manifest and speeds up status and search on large stores"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-skills@v1.16.13": {
-      "summary": "adds a Cursor plugin marketplace and lets orca launch local Cursor agents"
+    "cc-remote@v0.28.21": {
+      "summary": "pushes a credential service and grant so boxes refresh their own credentials"
     },
-    "slop-cop@v0.1.79": {
-      "summary": "updates the Go toolchain and networking dependencies"
+    "cc-review@v0.47.7": {
+      "summary": "front-loads start skill triggers within 250 characters"
+    },
+    "cc-skills@v1.16.18": {
+      "summary": "stops orca's cursor-local launching on hook load errors or prompting the owner"
+    },
+    "cc-sudo@v0.15.0": {
+      "summary": "keeps admin commands running across a brew upgrade"
+    },
+    "slop-cop@v0.1.84": {
+      "summary": "front-loads skill triggers within the 250-character listing cutoff"
     }
   },
   "version": 1
