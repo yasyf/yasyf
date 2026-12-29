@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-29T07:34:00Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-29T17:33:00Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,20 +29,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-29` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — lets the presence index tests accept SQLite 3.55's COVERING INDEX plan text
-- `2026-12-29` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — halves the coordinator prompt and adds the owner-question rule
-- `2026-12-29` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
-- `2026-12-29` Worked on a pull request in [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — persists eval trial logs and adds active/idle time and cache-write share
+- `2026-12-29` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — proves the pi bridge stays flat at 1 and 100 tool calls
+- `2026-12-29` Worked on a pull request in [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — adds a $0 CI ratchet on each profile's first-call overhead
+- `2026-12-29` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — removes the unused screenshot browser fallback
+- `2026-12-29` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — tests that answer floating stays flat at 1,000 answers
+- `2026-12-29` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — keeps named session pages bound across session restarts
+- `2026-12-29` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — reports pending early thread replies without blocking the carry-back preflight
+- `2026-12-29` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-29` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — pins cc-notes to v0.82.45
+- `2026-12-29` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-notes, captain-hook, cc-inbox, cc-slack, ccx, and cc-present formulas
+- `2026-12-29` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-29` Created something new in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
 - `2026-12-29` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
-- `2026-12-29` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-29` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — refuses gist publishing in worker runs
-- `2026-12-29` Discussed issues in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
-- `2026-12-29` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
-- `2026-12-29` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — adds a pi skills package manifest and scrubs private references
-- `2026-12-29` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — front-loads using-cci skill triggers within 250 characters
-- `2026-12-29` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — fits the slack skill description within 250 characters
 
-**64,802 contributions in the last year**
+**64,873 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -127,8 +127,8 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-29` [captain-hook v12.122.48](https://github.com/yasyf/captain-hook/releases/tag/v12.122.48)
-- `2026-12-29` [cc-notes v0.82.43](https://github.com/yasyf/cc-notes/releases/tag/v0.82.43)
+- `2026-12-29` [cc-notes v0.82.45](https://github.com/yasyf/cc-notes/releases/tag/v0.82.45) — makes record ingest fast: sorted authority writes, a lazy source view, and quicker sync
+- `2026-12-29` [captain-hook v12.122.48](https://github.com/yasyf/captain-hook/releases/tag/v12.122.48) — treats every non-interactive pi mode as headless and deletes the old v1 worker protocol
 - `2026-12-28` [cc-skills v1.16.18](https://github.com/yasyf/cc-skills/releases/tag/v1.16.18) — stops orca's cursor-local launching on hook load errors or prompting the owner
 - `2026-12-28` [cc-review v0.47.7](https://github.com/yasyf/cc-review/releases/tag/v0.47.7) — front-loads start skill triggers within 250 characters
 - `2026-12-28` [slop-cop v0.1.84](https://github.com/yasyf/slop-cop/releases/tag/v0.1.84) — front-loads skill triggers within the 250-character listing cutoff

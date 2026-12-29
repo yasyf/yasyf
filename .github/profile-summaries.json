@@ -1,61 +1,45 @@
 {
   "activity": {
     "PullRequestEvent:yasyf/captain-hook": {
-      "as_of": "2026-12-28",
-      "summary": "refuses gist publishing in worker runs"
+      "as_of": "2026-12-29",
+      "summary": "proves the pi bridge stays flat at 1 and 100 tool calls"
     },
-    "PullRequestEvent:yasyf/cc-context": {
-      "as_of": "2026-12-28",
-      "summary": "adds a pi skills package manifest and scrubs private references"
-    },
-    "PullRequestEvent:yasyf/cc-inbox": {
-      "as_of": "2026-12-28",
-      "summary": "front-loads using-cci skill triggers within 250 characters"
-    },
-    "PullRequestEvent:yasyf/cc-orchestrate": {
-      "as_of": "2026-12-28",
-      "summary": "front-loads cc-orchestrate skill triggers within 250 characters"
+    "PullRequestEvent:yasyf/cc-notes": {
+      "as_of": "2026-12-29",
+      "summary": "tests that answer floating stays flat at 1,000 answers"
     },
     "PullRequestEvent:yasyf/cc-present": {
-      "as_of": "2026-12-28",
-      "summary": "front-loads skill triggers within 250 characters"
-    },
-    "PullRequestEvent:yasyf/cc-review": {
-      "as_of": "2026-12-28",
-      "summary": "front-loads the start skill triggers within 250 characters"
-    },
-    "PullRequestEvent:yasyf/cc-skills": {
-      "as_of": "2026-12-28",
-      "summary": "lets the presence index tests accept SQLite 3.55's COVERING INDEX plan text"
-    },
-    "PullRequestEvent:yasyf/cc-slack": {
-      "as_of": "2026-12-28",
-      "summary": "fits the slack skill description within 250 characters"
-    },
-    "PullRequestEvent:yasyf/cc-transcript": {
-      "as_of": "2026-12-28",
-      "summary": "front-loads cc-transcript-investigate triggers within 250 chars"
+      "as_of": "2026-12-29",
+      "summary": "keeps named session pages bound across session restarts"
     },
     "PullRequestEvent:yasyf/cc-ui": {
-      "as_of": "2026-12-28",
-      "summary": "ships v0.6.11 with the front-loaded cc-ui skill triggers"
-    },
-    "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-28",
-      "summary": "halves the coordinator prompt and adds the owner-question rule"
+      "as_of": "2026-12-29",
+      "summary": "removes the unused screenshot browser fallback"
     },
     "PullRequestEvent:yasyf/pi-harness": {
-      "as_of": "2026-12-28",
-      "summary": "persists eval trial logs and adds active/idle time and cache-write share"
+      "as_of": "2026-12-29",
+      "summary": "adds a $0 CI ratchet on each profile's first-call overhead"
+    },
+    "PushEvent:yasyf/cc-unichat": {
+      "as_of": "c44be43bf769",
+      "summary": "reports pending early thread replies without blocking the carry-back preflight"
+    },
+    "PushEvent:yasyf/homebrew-tap": {
+      "as_of": "b2e065d0c56e",
+      "summary": "bumps the cc-notes, captain-hook, cc-inbox, cc-slack, ccx, and cc-present formulas"
+    },
+    "PushEvent:yasyf/pi-harness": {
+      "as_of": "8e660a67ad40",
+      "summary": "pins cc-notes to v0.82.45"
     }
   },
-  "generated_at": "2026-12-28T20:20:59Z",
+  "generated_at": "2026-12-29T17:30:00Z",
   "shipped": {
-    "captain-hook@v12.122.42": {
-      "summary": "adds a native pi extension and pi pack isolation"
+    "captain-hook@v12.122.48": {
+      "summary": "treats every non-interactive pi mode as headless and deletes the old v1 worker protocol"
     },
-    "cc-notes@v0.82.41": {
-      "summary": "adds a pi package manifest and speeds up status and search on large stores"
+    "cc-notes@v0.82.45": {
+      "summary": "makes record ingest fast: sorted authority writes, a lazy source view, and quicker sync"
     },
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
@@ -68,9 +52,6 @@
     },
     "cc-skills@v1.16.18": {
       "summary": "stops orca's cursor-local launching on hook load errors or prompting the owner"
-    },
-    "cc-sudo@v0.15.0": {
-      "summary": "keeps admin commands running across a brew upgrade"
     },
     "slop-cop@v0.1.84": {
       "summary": "front-loads skill triggers within the 250-character listing cutoff"
