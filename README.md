@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-28T20:20:59Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-29T07:34:00Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,20 +29,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-28` Worked on a pull request in [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — persists eval trial logs and adds active/idle time and cache-write share
-- `2026-12-28` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — halves the coordinator prompt and adds the owner-question rule
-- `2026-12-28` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — lets the presence index tests accept SQLite 3.55's COVERING INDEX plan text
-- `2026-12-28` Worked on a pull request in [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — ships v0.6.11 with the front-loaded cc-ui skill triggers
-- `2026-12-28` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — refuses gist publishing in worker runs
-- `2026-12-28` Worked on a pull request in [yasyf/cc-transcript](https://github.com/yasyf/cc-transcript) — front-loads cc-transcript-investigate triggers within 250 chars
-- `2026-12-28` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — fits the slack skill description within 250 characters
-- `2026-12-28` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — adds a pi skills package manifest and scrubs private references
-- `2026-12-28` Worked on a pull request in [yasyf/cc-review](https://github.com/yasyf/cc-review) — front-loads the start skill triggers within 250 characters
-- `2026-12-28` Worked on a pull request in [yasyf/cc-present](https://github.com/yasyf/cc-present) — front-loads skill triggers within 250 characters
-- `2026-12-28` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — front-loads using-cci skill triggers within 250 characters
-- `2026-12-28` Worked on a pull request in [yasyf/cc-orchestrate](https://github.com/yasyf/cc-orchestrate) — front-loads cc-orchestrate skill triggers within 250 characters
+- `2026-12-29` Worked on a pull request in [yasyf/cc-skills](https://github.com/yasyf/cc-skills) — lets the presence index tests accept SQLite 3.55's COVERING INDEX plan text
+- `2026-12-29` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — halves the coordinator prompt and adds the owner-question rule
+- `2026-12-29` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
+- `2026-12-29` Worked on a pull request in [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — persists eval trial logs and adds active/idle time and cache-write share
+- `2026-12-29` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
+- `2026-12-29` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-29` Worked on a pull request in [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — refuses gist publishing in worker runs
+- `2026-12-29` Discussed issues in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-29` Worked on a pull request in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
+- `2026-12-29` Worked on a pull request in [yasyf/cc-context](https://github.com/yasyf/cc-context) — adds a pi skills package manifest and scrubs private references
+- `2026-12-29` Worked on a pull request in [yasyf/cc-inbox](https://github.com/yasyf/cc-inbox) — front-loads using-cci skill triggers within 250 characters
+- `2026-12-29` Worked on a pull request in [yasyf/cc-slack](https://github.com/yasyf/cc-slack) — fits the slack skill description within 250 characters
 
-**63,603 contributions in the last year**
+**64,802 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -127,13 +127,12 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
-- `2026-12-28` [captain-hook v12.122.42](https://github.com/yasyf/captain-hook/releases/tag/v12.122.42) — adds a native pi extension and pi pack isolation
+- `2026-12-29` [captain-hook v12.122.48](https://github.com/yasyf/captain-hook/releases/tag/v12.122.48)
+- `2026-12-29` [cc-notes v0.82.43](https://github.com/yasyf/cc-notes/releases/tag/v0.82.43)
 - `2026-12-28` [cc-skills v1.16.18](https://github.com/yasyf/cc-skills/releases/tag/v1.16.18) — stops orca's cursor-local launching on hook load errors or prompting the owner
 - `2026-12-28` [cc-review v0.47.7](https://github.com/yasyf/cc-review/releases/tag/v0.47.7) — front-loads start skill triggers within 250 characters
 - `2026-12-28` [slop-cop v0.1.84](https://github.com/yasyf/slop-cop/releases/tag/v0.1.84) — front-loads skill triggers within the 250-character listing cutoff
-- `2026-12-28` [cc-notes v0.82.41](https://github.com/yasyf/cc-notes/releases/tag/v0.82.41) — adds a pi package manifest and speeds up status and search on large stores
 - `2026-12-28` [cc-remote v0.28.21](https://github.com/yasyf/cc-remote/releases/tag/v0.28.21) — pushes a credential service and grant so boxes refresh their own credentials
-- `2026-11-05` [cc-sudo v0.15.0](https://github.com/yasyf/cc-sudo/releases/tag/v0.15.0) — keeps admin commands running across a brew upgrade
 - `2026-10-28` [cc-pool v0.70.1](https://github.com/yasyf/cc-pool/releases/tag/v0.70.1) — drops the spctl gate Homebrew's sandbox always fails
 <!-- gh-profile:end:shipped -->
 
@@ -148,11 +147,11 @@
 
 <!-- gh-profile:start:languages -->
 ```text
-Go          ████████████████████   43%
-Python      ████████████████░░░░   35%
-Rust        ███░░░░░░░░░░░░░░░░░    6%
+Go          ████████████████████   42%
+Python      ██████████████████░░   38%
 Swift       ███░░░░░░░░░░░░░░░░░    6%
 TypeScript  ███░░░░░░░░░░░░░░░░░    6%
+Rust        ██░░░░░░░░░░░░░░░░░░    4%
 JavaScript  █░░░░░░░░░░░░░░░░░░░    2%
 Ruby        █░░░░░░░░░░░░░░░░░░░    2%
 ```
