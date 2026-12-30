@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-30T17:17:02Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-30T19:49:55Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -30,17 +30,17 @@
 
 <!-- gh-profile:start:activity -->
 - `2026-12-30` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps trials light and clears draft status on authorized landing
-- `2026-12-30` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-30` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-30` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — leaves encoded data out of a job's result, keeping it in the stream
-- `2026-12-30` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
-- `2026-12-30` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — normalizes pasted approval notes and guards duplicate pointer transitions
-- `2026-12-30` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
+- `2026-12-30` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
 - `2026-12-30` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — shows arm model and sub-cent significant figures on the eval report page
 - `2026-12-30` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
+- `2026-12-30` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-30` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-30` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — normalizes pasted approval notes and guards duplicate pointer transitions
+- `2026-12-30` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
+- `2026-12-30` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
 - `2026-12-30` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — keeps unrecoverable rm advice to two sentences for the copy bar
 - `2026-12-30` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-present formula to v0.62.37
-- `2026-12-30` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — names the published task page after its repo
 
 **65,249 contributions in the last year**
 <!-- gh-profile:end:activity -->
