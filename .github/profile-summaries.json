@@ -1,35 +1,31 @@
 {
   "activity": {
-    "PullRequestEvent:yasyf/cc-unichat": {
-      "as_of": "2026-12-30",
-      "summary": "keeps trials light and clears draft status on authorized landing"
-    },
     "PushEvent:yasyf/captain-hook": {
-      "as_of": "830fd5f53ace",
-      "summary": "keeps unrecoverable rm advice to two sentences for the copy bar"
+      "as_of": "2d8fd866f1b0",
+      "summary": "makes status --page corrections and failing state readable on phones"
     },
     "PushEvent:yasyf/cc-notes": {
-      "as_of": "f872d38181f6",
-      "summary": "names the published task page after its repo"
+      "as_of": "9fd016980d40",
+      "summary": "trims source lines and leads with title in status page branch and runs tables"
     },
     "PushEvent:yasyf/cc-ui": {
-      "as_of": "74e7df17b2d2",
-      "summary": "normalizes pasted approval notes and guards duplicate pointer transitions"
+      "as_of": "63b34485e52f",
+      "summary": "adds a DecisionTree piece with an invented Orchard T-14 demo"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "ae9b5a03542b",
-      "summary": "leaves encoded data out of a job's result, keeping it in the stream"
+      "as_of": "f58e16df9911",
+      "summary": "drops non-ccu launcher flags and simplifies decision-writing guidance"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "047241d19a05",
-      "summary": "bumps the cc-present formula to v0.62.37"
+      "as_of": "31d15028e3ef",
+      "summary": "bumps the cc-remote formula to v0.28.23"
     },
     "PushEvent:yasyf/pi-harness": {
-      "as_of": "a92d865114e4",
-      "summary": "shows arm model and sub-cent significant figures on the eval report page"
+      "as_of": "b108caef13a0",
+      "summary": "quotes pass^k in the eval page title"
     }
   },
-  "generated_at": "2026-12-30T17:17:02Z",
+  "generated_at": "2026-12-31T17:29:14Z",
   "shipped": {
     "captain-hook@v12.122.50": {
       "summary": "adds capt-hook status --page for cc-ui living status pages, readable on phones"
@@ -40,8 +36,8 @@
     "cc-pool@v0.70.1": {
       "summary": "drops the spctl gate Homebrew's sandbox always fails"
     },
-    "cc-remote@v0.28.22": {
-      "summary": "retries boat stdin upload on a restoring 409 and replays the body"
+    "cc-remote@v0.28.24": {
+      "summary": "saves each start's phase times and Boat restoring replies"
     },
     "cc-review@v0.47.7": {
       "summary": "front-loads start skill triggers within 250 characters"

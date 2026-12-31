@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-30T19:49:55Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-31T17:29:14Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,20 +29,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-30` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps trials light and clears draft status on authorized landing
-- `2026-12-30` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — leaves encoded data out of a job's result, keeping it in the stream
-- `2026-12-30` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-30` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — shows arm model and sub-cent significant figures on the eval report page
-- `2026-12-30` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
-- `2026-12-30` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
+- `2026-12-31` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.23
 - `2026-12-30` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-30` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — normalizes pasted approval notes and guards duplicate pointer transitions
+- `2026-12-30` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — drops non-ccu launcher flags and simplifies decision-writing guidance
+- `2026-12-30` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-30` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
+- `2026-12-30` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — adds a DecisionTree piece with an invented Orchard T-14 demo
+- `2026-12-30` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
 - `2026-12-30` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-30` Created something new in [yasyf/cc-notes](https://github.com/yasyf/cc-notes)
-- `2026-12-30` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — keeps unrecoverable rm advice to two sentences for the copy bar
-- `2026-12-30` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-present formula to v0.62.37
+- `2026-12-30` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — quotes pass^k in the eval page title
+- `2026-12-30` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
+- `2026-12-30` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — trims source lines and leads with title in status page branch and runs tables
+- `2026-12-30` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — makes status --page corrections and failing state readable on phones
 
-**65,249 contributions in the last year**
+**65,265 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
@@ -127,9 +127,9 @@
 ## 📦 Recently shipped
 
 <!-- gh-profile:start:shipped -->
+- `2026-12-31` [cc-remote v0.28.24](https://github.com/yasyf/cc-remote/releases/tag/v0.28.24) — saves each start's phase times and Boat restoring replies
 - `2026-12-30` [captain-hook v12.122.50](https://github.com/yasyf/captain-hook/releases/tag/v12.122.50) — adds capt-hook status --page for cc-ui living status pages, readable on phones
 - `2026-12-30` [cc-notes v0.82.46](https://github.com/yasyf/cc-notes/releases/tag/v0.82.46) — emits the task board as a cc-ui page with --page, led by phone-critical columns
-- `2026-12-30` [cc-remote v0.28.22](https://github.com/yasyf/cc-remote/releases/tag/v0.28.22) — retries boat stdin upload on a restoring 409 and replays the body
 - `2026-12-30` [slop-cop v0.1.85](https://github.com/yasyf/slop-cop/releases/tag/v0.1.85) — fails closed on non-timeout sentence pass errors
 - `2026-12-28` [cc-skills v1.16.18](https://github.com/yasyf/cc-skills/releases/tag/v1.16.18) — stops orca's cursor-local launching on hook load errors or prompting the owner
 - `2026-12-28` [cc-review v0.47.7](https://github.com/yasyf/cc-review/releases/tag/v0.47.7) — front-loads start skill triggers within 250 characters
