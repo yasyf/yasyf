@@ -1,31 +1,35 @@
 {
   "activity": {
-    "PushEvent:yasyf/captain-hook": {
-      "as_of": "2d8fd866f1b0",
-      "summary": "makes status --page corrections and failing state readable on phones"
+    "PullRequestEvent:yasyf/cc-remote": {
+      "as_of": "2026-12-31",
+      "summary": "saves how long each git step of a checkout took"
     },
-    "PushEvent:yasyf/cc-notes": {
-      "as_of": "9fd016980d40",
-      "summary": "trims source lines and leads with title in status page branch and runs tables"
+    "PullRequestEvent:yasyf/cc-unichat": {
+      "as_of": "2027-01-01",
+      "summary": "retires old daemon rollback code"
+    },
+    "PullRequestEvent:yasyf/pi-harness": {
+      "as_of": "2026-12-31",
+      "summary": "adds BashBackground, Monitor, TaskOutput and TaskStop for human TUI sessions"
+    },
+    "PushEvent:yasyf/cc-remote": {
+      "as_of": "a1229992b439",
+      "summary": "times the first clone without changing its git command"
     },
     "PushEvent:yasyf/cc-ui": {
       "as_of": "63b34485e52f",
       "summary": "adds a DecisionTree piece with an invented Orchard T-14 demo"
     },
     "PushEvent:yasyf/cc-unichat": {
-      "as_of": "f58e16df9911",
-      "summary": "drops non-ccu launcher flags and simplifies decision-writing guidance"
+      "as_of": "6a51b0a48527",
+      "summary": "keeps a single GitHub outage from waking a finished drive"
     },
     "PushEvent:yasyf/homebrew-tap": {
-      "as_of": "31d15028e3ef",
-      "summary": "bumps the cc-remote formula to v0.28.23"
-    },
-    "PushEvent:yasyf/pi-harness": {
-      "as_of": "b108caef13a0",
-      "summary": "quotes pass^k in the eval page title"
+      "as_of": "61cd85e985ff",
+      "summary": "bumps the cc-remote formula to v0.28.24"
     }
   },
-  "generated_at": "2026-12-31T17:29:14Z",
+  "generated_at": "2027-01-01T17:42:15Z",
   "shipped": {
     "captain-hook@v12.122.50": {
       "summary": "adds capt-hook status --page for cc-ui living status pages, readable on phones"

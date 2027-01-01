@@ -1,4 +1,4 @@
-<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2026-12-31T17:29:14Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
+<!-- gh-profile:meta {"intensity": "fancy", "last_refresh": "2027-01-01T17:42:15Z", "min_contributions": 750, "min_stars_badge": 30, "shipped_window_months": 6, "skill_version": "0.2.0"} -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
@@ -29,20 +29,20 @@
 <summary>Recent activity</summary>
 
 <!-- gh-profile:start:activity -->
-- `2026-12-31` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.23
+- `2027-01-01` Worked on a pull request in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — retires old daemon rollback code
+- `2026-12-31` Pushed to [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — times the first clone without changing its git command
+- `2026-12-31` Worked on a pull request in [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — adds BashBackground, Monitor, TaskOutput and TaskStop for human TUI sessions
+- `2026-12-31` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
+- `2026-12-31` Worked on a pull request in [yasyf/cc-remote](https://github.com/yasyf/cc-remote) — saves how long each git step of a checkout took
+- `2026-12-31` Pushed to [yasyf/homebrew-tap](https://github.com/yasyf/homebrew-tap) — bumps the cc-remote formula to v0.28.24
+- `2026-12-30` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — keeps a single GitHub outage from waking a finished drive
 - `2026-12-30` Was active in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
-- `2026-12-30` Pushed to [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat) — drops non-ccu launcher flags and simplifies decision-writing guidance
 - `2026-12-30` Created something new in [yasyf/cc-unichat](https://github.com/yasyf/cc-unichat)
+- `2026-12-30` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
 - `2026-12-30` Was active in [yasyf/cc-skills](https://github.com/yasyf/cc-skills)
 - `2026-12-30` Pushed to [yasyf/cc-ui](https://github.com/yasyf/cc-ui) — adds a DecisionTree piece with an invented Orchard T-14 demo
-- `2026-12-30` Created something new in [yasyf/cc-slack](https://github.com/yasyf/cc-slack)
-- `2026-12-30` Created something new in [yasyf/cc-ui](https://github.com/yasyf/cc-ui)
-- `2026-12-30` Pushed to [yasyf/pi-harness](https://github.com/yasyf/pi-harness) — quotes pass^k in the eval page title
-- `2026-12-30` Created something new in [yasyf/pi-harness](https://github.com/yasyf/pi-harness)
-- `2026-12-30` Pushed to [yasyf/cc-notes](https://github.com/yasyf/cc-notes) — trims source lines and leads with title in status page branch and runs tables
-- `2026-12-30` Pushed to [yasyf/captain-hook](https://github.com/yasyf/captain-hook) — makes status --page corrections and failing state readable on phones
 
-**65,265 contributions in the last year**
+**65,270 contributions in the last year**
 <!-- gh-profile:end:activity -->
 
 </details>
